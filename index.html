@@ -1315,7 +1315,11 @@
                 <div class="col-12 col-lg-8">
                   <div class="contact-form-wrapper glass-card">
                     <h4 class="mb-4">Send Me a Message</h4>
-                    <form class="contactform" method="post" action="php/process-form.php" id="contactForm">
+                    <form class="contactform" method="post" action="/" data-netlify="true" netlify-honeypot="bot-field" name="contact" id="contactForm">
+                      <input type="hidden" name="form-name" value="contact">
+                      <p class="d-none">
+                        <label>Don't fill this out if you're human: <input name="bot-field"></label>
+                      </p>
                       <div class="row">
                         <div class="col-12 col-md-6">
                           <div class="form-group-custom">

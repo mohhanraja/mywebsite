@@ -164,18 +164,35 @@
     });
   });
 
-  /* ===== CONTACT FORM — loading state ===== */
+  /* ===== CONTACT FORM — Netlify Forms AJAX submit ===== */
   var form = document.getElementById('contactForm');
   if (form) {
-    form.addEventListener('submit', function () {
-      var btn  = form.querySelector('.send-btn');
-      var span = btn ? btn.querySelector('.button-text') : null;
-      if (span) {
-        var orig = span.textContent;
-        span.textContent = 'Sending…';
-        btn.disabled = true;
-        setTimeout(function () { span.textContent = orig; btn.disabled = false; }, 4000);
-      }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var btn    = form.querySelector('.send-btn');
+      var span   = btn ? btn.querySelector('.button-text') : null;
+      var msgEl  = form.querySelector('.output_message');
+      var orig   = span ? span.textContent : '';
+
+      if (span) { span.textContent = 'Sending…'; btn.disabled = true; }
+      if (msgEl) { msgEl.textContent = ''; }
+
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      })
+        .then(function () {
+          if (msgEl) { msgEl.style.color = '#2ecc71'; msgEl.textContent = 'Message sent successfully!'; }
+          form.reset();
+        })
+        .catch(function () {
+          if (msgEl) { msgEl.style.color = '#e74c3c'; msgEl.textContent = 'Something went wrong. Please try again.'; }
+        })
+        .finally(function () {
+          if (span) { span.textContent = orig; }
+          if (btn) { btn.disabled = false; }
+        });
     });
   }
 
