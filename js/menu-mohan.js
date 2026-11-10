@@ -1,6 +1,6 @@
 /**
  * menu-mohan.js
- * Extended navigation controller for 6-page portfolio
+ * Extended navigation controller for 7-page portfolio
  * Mohanraj S – Full Stack Developer
  */
 
@@ -109,7 +109,7 @@ var link_contact = document.getElementById('link-contact');
   /* ---- "Contact Me" button on about ---- */
   if (link_contact) {
     link_contact.addEventListener('click', function () {
-      go(5); /* Contact = index 5 */
+      go(6); /* Contact = index 6 */
     });
   }
 

@@ -1,21 +1,31 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <title>Tunis - Personal Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- Template Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
-    <!-- Template CSS Files -->
+    <meta name="description" content="Mohanraj S – Senior Full Stack Developer with 8+ years of experience. I design, build, deploy and operate complete web, mobile and TV applications single-handedly: Angular 10–20, Ionic, React, Laravel, PHP, Node.js, Kotlin, MySQL, GitHub Actions CI/CD. Based in Chennai, India.">
+    <meta name="keywords" content="Senior Full Stack Developer, Angular Developer, Angular 20, Ionic, Laravel, PHP, Node.js, React, Flutter, Android TV, CI/CD, GitHub Actions, SaaS, Multi-tenant, ERP, Freelance Developer Chennai, Mohanraj S">
+    <meta name="author" content="Mohanraj S">
+    <meta property="og:title" content="Mohanraj S – Senior Full Stack Developer | End-to-End Product Engineer">
+    <meta property="og:description" content="8+ years. One engineer, whole product: Angular, Laravel, PHP, Node, Android TV, AI and CI/CD — from database schema to production.">
+    <meta property="og:type" content="website">
+    <title>Mohanraj S – Senior Full Stack Developer | Chennai</title>
+    <link rel="canonical" href="index.html">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Mohanraj S","jobTitle":"Senior Full Stack Developer","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressRegion":"Tamil Nadu","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/mohanraj-s-2966441b0/","https://github.com/mohhanraja"],"knowsAbout":["Angular","TypeScript","Ionic","Laravel","PHP","Node.js","React","Flutter","Kotlin","MySQL","CI/CD","GitHub Actions","Multi-tenant SaaS"]}
+    </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Template CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/component.css" rel="stylesheet">
     <link href="css/circle.css" rel="stylesheet">
     <link href="css/font-awesome.min.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
-    <!-- CSS Skin File -->
-    <link href="css/skins/green.css" rel="stylesheet">
-    <!-- Live Style Switcher - demo only -->
+    <link href="css/skins/yellow.css" rel="stylesheet">
+    <!-- Custom Portfolio CSS -->
+    <link href="css/mohan-portfolio.css" rel="stylesheet">
+    <!-- Alternate Skins -->
     <link rel="alternate stylesheet" type="text/css" title="blue" href="css/skins/blue.css">
     <link rel="alternate stylesheet" type="text/css" title="green" href="css/skins/green.css">
     <link rel="alternate stylesheet" type="text/css" title="yellow" href="css/skins/yellow.css">
@@ -27,1025 +37,1730 @@
     <link rel="alternate stylesheet" type="text/css" title="red" href="css/skins/red.css">
     <link rel="alternate stylesheet" type="text/css" title="yellowgreen" href="css/skins/yellowgreen.css">
     <link rel="stylesheet" type="text/css" href="css/styleswitcher.css">
-    <!-- Modernizr JS File -->
     <script src="js/modernizr.min.js"></script>
   </head>
   <body class="light home-page">
-    <!-- Live Style Switcher Starts - demo only -->
-    <div id="switcher" class="">
-      <div class="content-switcher">
-        <h4>COLOR SWITCHER</h4>
-        <ul>
-          <li>
-            <a href="#" onclick="setActiveStyleSheet('purple');" title="purple" class="color">
-              <img src="img/styleswitcher/purple.png" alt="purple">
-            </a>
-          </li>
-          <li>
-            <a href="#" onclick="setActiveStyleSheet('red');" title="red" class="color">
-              <img src="img/styleswitcher/red.png" alt="red">
-            </a>
-          </li>
-          <li>
-            <a href="#" onclick="setActiveStyleSheet('blueviolet');" title="blueviolet" class="color">
-              <img src="img/styleswitcher/blueviolet.png" alt="blueviolet">
-            </a>
-          </li>
-          <li>
-            <a href="#" onclick="setActiveStyleSheet('blue');" title="blue" class="color">
-              <img src="img/styleswitcher/blue.png" alt="blue">
-            </a>
-          </li>
-          <li>
-            <a href="#" onclick="setActiveStyleSheet('goldenrod');" title="goldenrod" class="color">
-              <img src="img/styleswitcher/goldenrod.png" alt="goldenrod">
-            </a>
-          </li>
-          <li>
-            <a href="#" onclick="setActiveStyleSheet('magenta');" title="magenta" class="color">
-              <img src="img/styleswitcher/magenta.png" alt="magenta">
-            </a>
-          </li>
-          <li>
-            <a href="#" onclick="setActiveStyleSheet('yellowgreen');" title="yellowgreen" class="color">
-              <img src="img/styleswitcher/yellowgreen.png" alt="yellowgreen">
-            </a>
-          </li>
-          <li>
-            <a href="#" onclick="setActiveStyleSheet('orange');" title="orange" class="color">
-              <img src="img/styleswitcher/orange.png" alt="orange">
-            </a>
-          </li>
-          <li>
-            <a href="#" onclick="setActiveStyleSheet('green');" title="green" class="color">
-              <img src="img/styleswitcher/green.png" alt="green">
-            </a>
-          </li>
-          <li>
-            <a href="#" onclick="setActiveStyleSheet('yellow');" title="yellow" class="color">
-              <img src="img/styleswitcher/yellow.png" alt="yellow">
-            </a>
-          </li>
-        </ul>
-        <h4>TRANSITION DIRECTION</h4>
-        <div class="flex justify-between transition-direction">
-          <div id="cornertopleft">
-            <div class="arrow cornertopleft"></div>
-          </div>
-          <div class="active" id="top">
-            <div class="arrow top"></div>
-          </div>
-          <div id="cornertopright">
-            <div class="arrow cornertopright"></div>
-          </div>
+
+    <!-- ===== PRELOADER ===== -->
+    <div id="preloader">
+      <div class="preloader-inner">
+        <div class="preloader-logo">
+          <span class="preloader-initials">M<span>S</span></span>
         </div>
-        <div class="flex justify-between transition-direction">
-          <div id="left">
-            <div class="arrow left"></div>
-          </div>
-          <div id="right">
-            <div class="arrow right"></div>
-          </div>
-        </div>
-        <div class="flex justify-between transition-direction">
-          <div id="cornerbottomleft">
-            <div class="arrow cornerbottomleft"></div>
-          </div>
-          <div id="bottom">
-            <div class="arrow bottom"></div>
-          </div>
-          <div id="cornerbottomright">
-            <div class="arrow cornerbottomright"></div>
-          </div>
-        </div>
-        <span>Navigate between sections to see the effect.</span>
-        <div id="hideSwitcher">&times;</div>
+        <div class="line"></div>
+        <p class="preloader-text">Loading Portfolio...</p>
       </div>
     </div>
-    <div id="showSwitcher" class="styleSecondColor">
-      <i class="fa fa-cog fa-spin"></i>
-    </div>
-    <!-- Live Style Switcher Ends - demo only -->
-    <!-- PRELOADER STARTS -->
-    <div id="preloader">
-      <div class="line"></div>
-    </div>
-    <!-- PRELOADER ENDS -->
-    <!-- Header Starts -->
+
+    <!-- ===== HEADER / NAV ===== -->
     <header class="header" id="navbar-collapse-toggle">
-      <!-- Fixed Navigation Starts -->
+      <!-- Desktop Sidebar Nav -->
       <ul id="desktop-nav" class="icon-menu d-none d-lg-block">
-        <li class="icon-box desktop-nav-element active">
+        <li class="icon-box desktop-nav-element active" title="Home">
           <i class="fa fa-home"></i>
-          <div>
-            <h2>Home</h2>
-          </div>
+          <div><h2>Home</h2></div>
         </li>
-        <li class="icon-box desktop-nav-element">
+        <li class="icon-box desktop-nav-element" title="About">
           <i class="fa fa-user"></i>
-          <div>
-            <h2>About</h2>
-          </div>
+          <div><h2>About</h2></div>
         </li>
-        <li class="icon-box desktop-nav-element">
+        <li class="icon-box desktop-nav-element" title="Skills">
+          <i class="fa fa-code"></i>
+          <div><h2>Skills</h2></div>
+        </li>
+        <li class="icon-box desktop-nav-element" title="Projects">
+          <i class="fa fa-laptop"></i>
+          <div><h2>Projects</h2></div>
+        </li>
+        <li class="icon-box desktop-nav-element" title="Engineering">
+          <i class="fa fa-cogs"></i>
+          <div><h2>Engineering</h2></div>
+        </li>
+        <li class="icon-box desktop-nav-element" title="Experience">
           <i class="fa fa-briefcase"></i>
-          <div>
-            <h2>Portfolio</h2>
-          </div>
+          <div><h2>Experience</h2></div>
         </li>
-        <li class="icon-box desktop-nav-element">
+        <li class="icon-box desktop-nav-element" title="Contact">
           <i class="fa fa-envelope-open"></i>
-          <div>
-            <h2>Contact</h2>
-          </div>
-        </li>
-        <li class="icon-box desktop-nav-element">
-          <i class="fa fa-comments"></i>
-          <div>
-            <h2>Blog</h2>
-          </div>
+          <div><h2>Contact</h2></div>
         </li>
       </ul>
-      <!-- Fixed Navigation Ends -->
-      <!-- Mobile Menu Starts -->
+
+      <!-- Mobile Menu -->
       <nav class="d-block d-lg-none">
         <div class="inputmobile" id="inputmobile">
           <div id="trigger-mobile" class="trigger-mobile">
-            <span></span>
-            <span></span>
-            <span></span>
+            <span></span><span></span><span></span>
           </div>
           <ul class="list-unstyled" id="mobile-nav">
             <li class="mobile-nav-element home-link active">
-              <div>
-                <i class="fa fa-home"></i>
-                <span>Home</span>
-              </div>
+              <div><i class="fa fa-home"></i><span>Home</span></div>
             </li>
             <li class="mobile-nav-element">
-              <div>
-                <i class="fa fa-user"></i>
-                <span>About</span>
-              </div>
+              <div><i class="fa fa-user"></i><span>About</span></div>
             </li>
             <li class="mobile-nav-element">
-              <div>
-                <i class="fa fa-folder-open"></i>
-                <span>Portfolio</span>
-              </div>
+              <div><i class="fa fa-code"></i><span>Skills</span></div>
             </li>
             <li class="mobile-nav-element">
-              <div>
-                <i class="fa fa-envelope-open"></i>
-                <span>Contact</span>
-              </div>
+              <div><i class="fa fa-laptop"></i><span>Projects</span></div>
             </li>
             <li class="mobile-nav-element">
-              <div>
-                <i class="fa fa-comments"></i>
-                <span>Blog</span>
-              </div>
+              <div><i class="fa fa-cogs"></i><span>Engineering</span></div>
+            </li>
+            <li class="mobile-nav-element">
+              <div><i class="fa fa-briefcase"></i><span>Experience</span></div>
+            </li>
+            <li class="mobile-nav-element">
+              <div><i class="fa fa-envelope-open"></i><span>Contact</span></div>
             </li>
           </ul>
         </div>
       </nav>
-      <!-- Mobile Menu Ends -->
     </header>
-    <!-- Header Ends -->
-    <!-- Main Content Starts -->
+
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- Dark / Light Mode Toggle -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+      <i class="fa fa-sun-o"></i>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/918681980309" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <i class="fa fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== PAGES WRAPPER ===== -->
     <div class="pages">
-      <!-- Home Starts -->
+
+      <!-- ======================================================
+           PAGE 1 — HOME
+      ====================================================== -->
       <div class="page page--current" id="home">
         <div class="home">
           <div class="container-fluid main-container container-home p-0">
             <div class="color-block d-none d-lg-block"></div>
             <div class="row home-details-container align-items-center">
-              <img class="col-lg-4 position-fixed d-none d-lg-block" src="img/light.jpg" alt="">
+
+              <!-- Profile Visual (Desktop) -->
+              <img src="img/dark1.jpg" class="col-lg-4 position-fixed d-none d-lg-block home-photo" alt="Mohanraj S">
+
+              <!-- Home Content -->
               <div class="col-12 col-lg-8 offset-lg-4 home-details text-left text-sm-center text-lg-left">
                 <div>
-                  <img src="img/img-mobile.jpg" class="img-fluid main-img-mobile d-none d-sm-block d-lg-none" alt="my picture">
-                  <h1 class="text-uppercase poppins-font">I'm lucy milner. <span>web designer</span>
+                  <!-- Mobile Photo -->
+                  <img src="img/img-mobile-light.jpg" class="img-fluid main-img-mobile d-block d-lg-none" alt="Mohanraj S">
+
+                  <div class="home-greeting">
+                    <span class="greeting-wave">👋</span>
+                    <span class="greeting-text">Hello, I'm</span>
+                  </div>
+
+                  <h1 class="text-uppercase poppins-font home-name">
+                    Mohanraj S
+                    <span class="home-title-typed" id="typedTitle"></span>
                   </h1>
-                  <p class="open-sans-font">I'm a Tunisian based web designer & front‑end developer focused on crafting clean & user‑friendly experiences, I am passionate about building excellent software that improves the lives of those around me.</p>
-                  <a id="link-about" class="button">
-                    <span class="button-text">more about me</span>
-                    <span class="button-icon fa fa-arrow-right"></span>
-                  </a>
+
+                  <p class="open-sans-font home-tagline">
+                    "One engineer. The whole product — database schema to production, web to Android TV."
+                  </p>
+
+                  <div class="profile-tech-stack">
+                    <span class="tech-pill">Angular 20</span>
+                    <span class="tech-pill">Laravel / PHP</span>
+                    <span class="tech-pill">Node &amp; React</span>
+                    <span class="tech-pill">CI/CD</span>
+                  </div>
+
+                  <div class="home-stats-mini">
+                    <div class="stat-mini">
+                      <span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span>
+                      <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-mini">
+                      <span class="stat-num" data-target="8">0</span><span class="stat-plus">+</span>
+                      <span class="stat-label">Yrs Exp.</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-mini">
+                      <span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span>
+                      <span class="stat-label">Technologies</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-mini">
+                      <span class="stat-num" data-target="4">0</span><span class="stat-plus">+</span>
+                      <span class="stat-label">Companies</span>
+                    </div>
+                  </div>
+
+                  <div class="home-buttons">
+                    <a id="link-about" class="button btn-primary-custom" role="button">
+                      <span class="button-text">About Me</span>
+                      <span class="button-icon fa fa-arrow-right"></span>
+                    </a>
+                    <a href="resume.html" target="_blank" rel="noopener" class="button btn-outline-custom" id="downloadResume">
+                      <span class="button-text">View / Save CV (PDF)</span>
+                      <span class="button-icon fa fa-download"></span>
+                    </a>
+                  </div>
+
+                  <ul class="home-social list-unstyled">
+                    <li><a href="https://www.linkedin.com/in/mohanraj-s-2966441b0/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon-link"><i class="fa fa-linkedin"></i></a></li>
+                    <li><a href="https://github.com/mohhanraja" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon-link"><i class="fa fa-github"></i></a></li>
+                    <li><a href="mailto:mohhanraja@gmail.com" aria-label="Email" class="social-icon-link"><i class="fa fa-envelope"></i></a></li>
+                    <li><a href="tel:+918681980309" aria-label="Phone" class="social-icon-link"><i class="fa fa-phone"></i></a></li>
+                    <li><a href="https://wa.me/918681980309" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-icon-link"><i class="fa fa-whatsapp"></i></a></li>
+                  </ul>
+
+                  <div class="home-location">
+                    <i class="fa fa-map-marker"></i>
+                    <span>Chennai, Tamil Nadu, India</span>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-      <!-- Home Ends -->
-      <!-- About Starts -->
+      </div><!-- /HOME -->
+
+      <!-- ======================================================
+           PAGE 2 — ABOUT
+      ====================================================== -->
       <div class="page" id="about">
-        <!-- Main Content Starts -->
-        <!-- Section Title Starts -->
         <div class="title-section text-left text-sm-center">
-          <h2>ABOUT <span>ME</span>
-          </h2>
-          <span class="title-bg">Resume</span>
+          <h2>ABOUT <span>ME</span></h2>
+          <span class="title-bg">About</span>
         </div>
-        <!-- Section Title Ends -->
         <div class="about">
           <div class="main-content">
             <div class="container">
-              <div class="row">
-                <!-- Personal Info Starts -->
-                <div class="col-12 col-lg-5 col-xl-6">
-                  <div class="row">
-                    <div class="col-12">
-                      <h3 class="text-uppercase custom-title mb-0 ft-wt-600">personal infos</h3>
+
+              <div class="row align-items-center mb-0">
+                <!-- Avatar column -->
+                <div class="col-12 col-lg-4 mb-5 mb-lg-0 text-center">
+                  <div class="about-photo-wrapper">
+                    <div class="about-avatar">
+                      <div class="about-avatar-inner">MS</div>
+                      <div class="about-avatar-badge"><i class="fa fa-laptop"></i> Senior Full Stack</div>
                     </div>
-                    <div class="col-12 d-block d-sm-none">
-                      <img src="img/img-mobile.jpg" class="img-fluid main-img-mobile" alt="my picture">
+                    <div class="about-info-pills">
+                      <div class="info-pill"><i class="fa fa-map-marker"></i> Chennai, Tamil Nadu, India</div>
+                      <div class="info-pill"><i class="fa fa-envelope"></i> mohhanraja@gmail.com</div>
+                      <div class="info-pill"><i class="fa fa-phone"></i> +91 8681980309</div>
+                      <div class="info-pill"><i class="fa fa-circle available-dot"></i> Available for Projects</div>
                     </div>
-                    <div class="col-6">
-                      <ul class="about-list list-unstyled open-sans-font">
-                        <li>
-                          <span class="title">first name :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Lucy</span>
-                        </li>
-                        <li>
-                          <span class="title">last name :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Milner</span>
-                        </li>
-                        <li>
-                          <span class="title">Age :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">27 Years</span>
-                        </li>
-                        <li>
-                          <span class="title">Nationality :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Tunisian</span>
-                        </li>
-                        <li>
-                          <span class="title">Freelance :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Available</span>
-                        </li>
-                      </ul>
+                  </div>
+                </div>
+
+                <!-- Bio column -->
+                <div class="col-12 col-lg-8">
+                  <div class="about-text-block">
+                    <h3 class="about-heading">Senior Full Stack Developer &amp; Product Engineer</h3>
+                    <p class="open-sans-font about-description">
+                      I am a <strong>Senior Full Stack Developer with 8+ years of experience</strong> delivering web, mobile and TV applications <strong>end-to-end as a single engineer</strong> — requirements, UI/UX, database design, back-end APIs, front-end, security, automated testing, <strong>CI/CD pipelines</strong>, deployment and production support. At <strong>Tata Consultancy Services</strong> I deliver and lead front-end work for pharmacy, banking and telecom clients on Angular 10 through 20 — currently building the Walgreens pharmacy platform with <strong>Signals, zoneless change detection and Micro Frontends</strong>.
+                    </p>
+                    <p class="open-sans-font about-description">
+                      Beyond client work I independently own complete products: a <strong>multi-tenant digital-signage SaaS</strong> with a native <strong>Kotlin Android TV</strong> player, a <strong>Laravel</strong> restaurant ERP, a <strong>20-module inventory ERP</strong>, POS analytics with an <strong>OpenAI</strong> natural-language-to-SQL assistant, a <strong>Node/React</strong> review SaaS, <strong>WebAuthn</strong> passwordless auth, and <strong>Angular 20 / Ionic / Capacitor</strong> apps — each with tests, migrations and automated <strong>GitHub Actions</strong> deployment.
+                    </p>
+                    <p class="open-sans-font about-description">
+                      I care about the unglamorous parts that make software last: tenant isolation, audit trails, encrypted secrets, idempotent migrations, backups before every upgrade, health checks after every release, and documentation another engineer can actually run.
+                    </p>
+
+                    <div class="about-details-grid">
+                      <div class="detail-item">
+                        <span class="detail-label">Name</span>
+                        <span class="detail-value">Mohanraj S</span>
+                      </div>
+                      <div class="detail-item">
+                        <span class="detail-label">Role</span>
+                        <span class="detail-value">Senior Full Stack Developer / Product Engineer</span>
+                      </div>
+                      <div class="detail-item">
+                        <span class="detail-label">Experience</span>
+                        <span class="detail-value">8+ Years</span>
+                      </div>
+                      <div class="detail-item">
+                        <span class="detail-label">Location</span>
+                        <span class="detail-value">Chennai, Tamil Nadu</span>
+                      </div>
+                      <div class="detail-item">
+                        <span class="detail-label">Specialization</span>
+                        <span class="detail-value">Angular / PHP &amp; Laravel / CI-CD</span>
+                      </div>
+                      <div class="detail-item">
+                        <span class="detail-label">Status</span>
+                        <span class="detail-value available-status"><span class="pulse-dot"></span>Available</span>
+                      </div>
                     </div>
-                    <div class="col-6">
-                      <ul class="about-list list-unstyled open-sans-font">
-                        <li>
-                          <span class="title">Address :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Tunis</span>
-                        </li>
-                        <li>
-                          <span class="title">phone :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">+21621184010</span>
-                        </li>
-                        <li>
-                          <span class="title">Email :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">you@mail.com</span>
-                        </li>
-                        <li>
-                          <span class="title">Skype :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">lucy.milner</span>
-                        </li>
-                        <li>
-                          <span class="title">langages :</span>
-                          <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">French, English</span>
-                        </li>
-                      </ul>
-                    </div>
-                    <div class="col-12 mt-3">
-                      <a class="button" href="#">
-                        <span class="button-text">Download CV</span>
+
+                    <div class="home-buttons mt-4">
+                      <a href="resume.html" target="_blank" rel="noopener" id="downloadResume2" class="button">
+                        <span class="button-text">View / Save Resume</span>
                         <span class="button-icon fa fa-download"></span>
+                      </a>
+                      <a id="link-contact" class="button btn-outline-custom" role="button">
+                        <span class="button-text">Contact Me</span>
+                        <span class="button-icon fa fa-send"></span>
                       </a>
                     </div>
                   </div>
                 </div>
-                <!-- Personal Info Ends -->
-                <!-- Boxes Starts -->
-                <div class="col-12 col-lg-7 col-xl-6 mt-5 mt-lg-0">
-                  <div class="row">
-                    <div class="col-6">
-                      <div class="box-stats with-margin">
-                        <h3 class="poppins-font position-relative">12</h3>
-                        <p class="open-sans-font m-0 position-relative text-uppercase">years of <span class="d-block">experience</span>
-                        </p>
-                      </div>
-                    </div>
-                    <div class="col-6">
-                      <div class="box-stats with-margin">
-                        <h3 class="poppins-font position-relative">97</h3>
-                        <p class="open-sans-font m-0 position-relative text-uppercase">completed <span class="d-block">projects</span>
-                        </p>
-                      </div>
-                    </div>
-                    <div class="col-6">
-                      <div class="box-stats">
-                        <h3 class="poppins-font position-relative">81</h3>
-                        <p class="open-sans-font m-0 position-relative text-uppercase">Happy <span class="d-block">customers</span>
-                        </p>
-                      </div>
-                    </div>
-                    <div class="col-6">
-                      <div class="box-stats">
-                        <h3 class="poppins-font position-relative">53</h3>
-                        <p class="open-sans-font m-0 position-relative text-uppercase">awards <span class="d-block">won</span>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!-- Boxes Ends -->
               </div>
+
               <hr class="separator">
-              <!-- Skills Starts -->
-              <div class="row">
-                <div class="col-12">
-                  <h3 class="text-uppercase pb-4 pb-sm-5 mb-3 mb-sm-0 text-left text-sm-center custom-title ft-wt-600">My Skills</h3>
-                </div>
-                <div class="col-6 col-md-3 mb-3 mb-sm-5">
-                  <div class="c100 p25">
-                    <span>25%</span>
-                    <div class="slice">
-                      <div class="bar"></div>
-                      <div class="fill"></div>
-                    </div>
+
+              <!-- Stats -->
+              <div class="row stats-row">
+                <div class="col-6 col-lg-3 mb-4">
+                  <div class="box-stats glass-card text-center">
+                    <div class="stat-icon"><i class="fa fa-code"></i></div>
+                    <h3 class="counter-num" data-target="30">0</h3>
+                    <p>Projects Delivered</p>
                   </div>
-                  <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">html</h6>
                 </div>
-                <div class="col-6 col-md-3 mb-3 mb-sm-5">
-                  <div class="c100 p89">
-                    <span>89%</span>
-                    <div class="slice">
-                      <div class="bar"></div>
-                      <div class="fill"></div>
-                    </div>
+                <div class="col-6 col-lg-3 mb-4">
+                  <div class="box-stats glass-card text-center">
+                    <div class="stat-icon"><i class="fa fa-clock-o"></i></div>
+                    <h3 class="counter-num" data-target="8">0</h3>
+                    <p>Years Experience</p>
                   </div>
-                  <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">javascript</h6>
                 </div>
-                <div class="col-6 col-md-3 mb-3 mb-sm-5">
-                  <div class="c100 p70">
-                    <span>70%</span>
-                    <div class="slice">
-                      <div class="bar"></div>
-                      <div class="fill"></div>
-                    </div>
+                <div class="col-6 col-lg-3 mb-4">
+                  <div class="box-stats glass-card text-center">
+                    <div class="stat-icon"><i class="fa fa-building"></i></div>
+                    <h3 class="counter-num" data-target="4">0</h3>
+                    <p>Companies Worked At</p>
                   </div>
-                  <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">css</h6>
                 </div>
-                <div class="col-6 col-md-3 mb-3 mb-sm-5">
-                  <div class="c100 p66">
-                    <span>66%</span>
-                    <div class="slice">
-                      <div class="bar"></div>
-                      <div class="fill"></div>
-                    </div>
+                <div class="col-6 col-lg-3 mb-4">
+                  <div class="box-stats glass-card text-center">
+                    <div class="stat-icon"><i class="fa fa-rocket"></i></div>
+                    <h3 class="counter-num" data-target="30">0</h3>
+                    <p>Technologies Used</p>
                   </div>
-                  <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">php</h6>
-                </div>
-                <div class="col-6 col-md-3 mb-3 mb-sm-5">
-                  <div class="c100 p95">
-                    <span>95%</span>
-                    <div class="slice">
-                      <div class="bar"></div>
-                      <div class="fill"></div>
-                    </div>
-                  </div>
-                  <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">wordpress</h6>
-                </div>
-                <div class="col-6 col-md-3 mb-3 mb-sm-5">
-                  <div class="c100 p50">
-                    <span>50%</span>
-                    <div class="slice">
-                      <div class="bar"></div>
-                      <div class="fill"></div>
-                    </div>
-                  </div>
-                  <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">jquery</h6>
-                </div>
-                <div class="col-6 col-md-3 mb-3 mb-sm-5">
-                  <div class="c100 p65">
-                    <span>65%</span>
-                    <div class="slice">
-                      <div class="bar"></div>
-                      <div class="fill"></div>
-                    </div>
-                  </div>
-                  <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">angular</h6>
-                </div>
-                <div class="col-6 col-md-3 mb-3 mb-sm-5">
-                  <div class="c100 p45">
-                    <span>45%</span>
-                    <div class="slice">
-                      <div class="bar"></div>
-                      <div class="fill"></div>
-                    </div>
-                  </div>
-                  <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">react</h6>
                 </div>
               </div>
-              <!-- Skills Ends -->
-              <hr class="separator mt-1">
-              <!-- Experience & Education Starts -->
+
+              <hr class="separator">
+
+              <!-- Services -->
               <div class="row">
-                <div class="col-12">
-                  <h3 class="text-uppercase pb-5 mb-0 text-left text-sm-center custom-title ft-wt-600">Experience <span>&</span> Education </h3>
+                <div class="col-12 text-center mb-5">
+                  <h3 class="text-uppercase custom-title ft-wt-600">What I <span class="accent-text">Offer</span></h3>
                 </div>
-                <div class="col-lg-6 m-15px-tb">
+
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-laptop"></i></div>
+                    <h4>Angular Front-End Development</h4>
+                    <p>Building responsive, component-driven UIs with Angular 10 through 20 — Signals, zoneless, standalone, Micro Frontends, NgRx, RxJS, PrimeNG and Angular Material.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-code"></i></div>
+                    <h4>PHP Backend Development</h4>
+                    <p>Custom PHP applications and APIs built with CodeIgniter, Symfony and Core PHP, backed by clean, secure coding practices.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-users"></i></div>
+                    <h4>Front-End Team Leadership</h4>
+                    <p>Leading front-end teams end-to-end — requirement analysis, screen design, code reviews and quality-driven delivery.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-exchange"></i></div>
+                    <h4>REST API Integration</h4>
+                    <p>Designing and integrating RESTful and JSON-based APIs for dynamic content rendering and back-end data exchange.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-database"></i></div>
+                    <h4>Database Design</h4>
+                    <p>Writing optimized SQL queries, functions and schema design using MySQL and MSSQL for high-performance applications.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-lock"></i></div>
+                    <h4>Authentication &amp; Authorization</h4>
+                    <p>Implementing JWT-based authentication, role-based access control, and secure session management for web applications.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-cogs"></i></div>
+                    <h4>Custom MIS / ERP Systems</h4>
+                    <p>Tailored Management Information Systems and ERP modules for sales, purchase, inventory and service workflows.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-tachometer"></i></div>
+                    <h4>Admin Dashboards &amp; Reporting</h4>
+                    <p>Interactive admin panels, audit logs, control sheets and Excel/PDF report generation using jsPDF, Html2Canvas and PhpSpreadsheet.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-shopping-cart"></i></div>
+                    <h4>Ecommerce &amp; Business Web Apps</h4>
+                    <p>End-to-end ecommerce, school management and business web applications with admin panels and role-based workflows.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-random"></i></div>
+                    <h4>CI/CD &amp; Release Automation</h4>
+                    <p>GitHub Actions pipelines that lint, test against a real database, build, deploy, back up, migrate and health-check — on every push to main.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-sitemap"></i></div>
+                    <h4>Multi-Tenant SaaS Architecture</h4>
+                    <p>Organisation-scoped data isolation, plan limits, billing hooks (Razorpay / UPI), platform-admin consoles and per-tenant audit trails.</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-tv"></i></div>
+                    <h4>Mobile, TV &amp; Cross-Platform</h4>
+                    <p>Ionic/Capacitor, Flutter and native Kotlin (Media3) apps with offline-first playback, D-pad navigation and device pairing.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div><!-- /ABOUT -->
+
+      <!-- ======================================================
+           PAGE 3 — SKILLS
+      ====================================================== -->
+      <div class="page" id="skills">
+        <div class="title-section text-left text-sm-center">
+          <h2>MY <span>SKILLS</span></h2>
+          <span class="title-bg">Skills</span>
+        </div>
+        <div class="skills-page">
+          <div class="main-content">
+            <div class="container">
+
+              <!-- Tab Buttons -->
+              <div class="skills-tabs text-center mb-5">
+                <button class="skill-tab-btn active" data-tab="frontend">Frontend</button>
+                <button class="skill-tab-btn" data-tab="backend">Backend</button>
+                <button class="skill-tab-btn" data-tab="database">Database</button>
+                <button class="skill-tab-btn" data-tab="personal">Personal Projects</button>
+                <button class="skill-tab-btn" data-tab="devops">DevOps &amp; CI/CD</button>
+                <button class="skill-tab-btn" data-tab="mobile">Mobile &amp; TV</button>
+                <button class="skill-tab-btn" data-tab="tools">Tools</button>
+              </div>
+
+              <!-- ---- FRONTEND ---- -->
+              <div class="skill-tab-content active" id="tab-frontend">
+                <div class="row">
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-code"></i> Angular (10 → 20)</span>
+                        <span class="skill-percent">92%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-code"></i> TypeScript</span>
+                        <span class="skill-percent">90%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-html5"></i> HTML5</span>
+                        <span class="skill-percent">95%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-css3"></i> CSS3</span>
+                        <span class="skill-percent">90%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-signal"></i> Signals &amp; Zoneless (Angular 20)</span>
+                        <span class="skill-percent">88%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-js-square"></i> JavaScript / jQuery</span>
+                        <span class="skill-percent">90%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-th-large"></i> Bootstrap / Material Design</span>
+                        <span class="skill-percent">92%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-th"></i> PrimeNG / Angular Material</span>
+                        <span class="skill-percent">88%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-refresh"></i> RxJS / NgRx</span>
+                        <span class="skill-percent">85%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-puzzle-piece"></i> Micro Frontends (Module Federation)</span>
+                        <span class="skill-percent">82%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Tech Cards -->
+                <div class="row mt-4">
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon ng-icon">Ng</div><span>Angular</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon ts-icon">TS</div><span>TypeScript</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon html-icon">H5</div><span>HTML5</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon css-icon">C3</div><span>CSS3</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon js-icon">JS</div><span>JavaScript</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon jq-icon">$( )</div><span>jQuery</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon bs-icon">BS</div><span>Bootstrap</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon prime-icon">PN</div><span>PrimeNG</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon ng-icon">Sg</div><span>Signals</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon ts-icon">Nx</div><span>NgRx</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon next-icon">MF</div><span>Micro Frontends</span></div></div>
+                </div>
+              </div>
+
+              <!-- ---- BACKEND ---- -->
+              <div class="skill-tab-content" id="tab-backend">
+                <div class="row">
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-server"></i> PHP (Core)</span>
+                        <span class="skill-percent">90%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-cogs"></i> CodeIgniter</span>
+                        <span class="skill-percent">88%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-cog"></i> Symfony</span>
+                        <span class="skill-percent">78%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-exchange"></i> REST APIs / JSON</span>
+                        <span class="skill-percent">90%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-lock"></i> JWT Authentication &amp; Authorization</span>
+                        <span class="skill-percent">85%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-bug"></i> Debugging &amp; Unit Testing</span>
+                        <span class="skill-percent">85%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="row mt-4">
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon php-icon">PHP</div><span>PHP</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon ci-icon">CI</div><span>CodeIgniter</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon sf-icon">Sf</div><span>Symfony</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon api-icon">API</div><span>REST API</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon json-icon">{}</div><span>JSON</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon auth-icon"><i class="fa fa-lock"></i></div><span>JWT Auth</span></div></div>
+                </div>
+              </div>
+
+              <!-- ---- DATABASE ---- -->
+              <div class="skill-tab-content" id="tab-database">
+                <div class="row">
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-database"></i> MySQL</span>
+                        <span class="skill-percent">92%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-database"></i> MSSQL</span>
+                        <span class="skill-percent">80%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-code"></i> SQL Queries &amp; Functions</span>
+                        <span class="skill-percent">88%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-sitemap"></i> Schema Design</span>
+                        <span class="skill-percent">85%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="row mt-4">
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon mysql-icon">SQL</div><span>MySQL</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon mssql-icon">MS</div><span>MSSQL</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon schema-icon"><i class="fa fa-sitemap"></i></div><span>Schema Design</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon perf-icon"><i class="fa fa-tachometer"></i></div><span>Query Tuning</span></div></div>
+                </div>
+              </div>
+
+              <!-- ---- PERSONAL PROJECTS STACK ---- -->
+              <div class="skill-tab-content" id="tab-personal">
+                <div class="row">
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-fire"></i> Laravel</span>
+                        <span class="skill-percent">85%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-code-fork"></i> React 19</span>
+                        <span class="skill-percent">78%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-mobile"></i> Flutter / Dart</span>
+                        <span class="skill-percent">72%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-cubes"></i> Node.js / Express</span>
+                        <span class="skill-percent">75%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-code"></i> Next.js</span>
+                        <span class="skill-percent">75%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-comments"></i> OpenAI API Integration</span>
+                        <span class="skill-percent">80%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-leaf"></i> MongoDB</span>
+                        <span class="skill-percent">72%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="row mt-4">
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon laravel-icon">La</div><span>Laravel</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon react-icon">Re</div><span>React 19</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon next-icon">Nx</div><span>Next.js</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon flutter-icon">Fl</div><span>Flutter</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon node-icon">Nd</div><span>Node.js</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon mongo-icon">Mo</div><span>MongoDB</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon openai-icon">AI</div><span>OpenAI API</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon tw-icon">Tw</div><span>Tailwind</span></div></div>
+                </div>
+              </div>
+
+
+              <!-- ---- DEVOPS & CI/CD ---- -->
+              <div class="skill-tab-content" id="tab-devops">
+                <div class="row">
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-github"></i> GitHub Actions (CI + CD)</span><span class="skill-percent">90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-exchange"></i> Webhook Auto-Deploy (HMAC-SHA256)</span><span class="skill-percent">88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-server"></i> cPanel / Apache / Nginx + PHP-FPM</span><span class="skill-percent">88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-database"></i> DB Migrations, Backups &amp; Rollback</span><span class="skill-percent">90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-check-square-o"></i> PHPUnit / Node Test Runner</span><span class="skill-percent">85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-flask"></i> Playwright E2E + axe Accessibility</span><span class="skill-percent">82%</span></div><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-cloud"></i> AWS (client deployments)</span><span class="skill-percent">70%</span></div><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-shield"></i> Security Hardening &amp; Secrets</span><span class="skill-percent">85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                  </div>
+                </div>
+                <div class="row mt-4">
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon gh-icon"><i class="fa fa-github"></i></div><span>GitHub Actions</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon git-icon"><i class="fa fa-git"></i></div><span>Git Flow</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon api-icon">FTPS</div><span>FTPS Deploy</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon json-icon">YML</div><span>YAML Workflows</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon node-icon">Nd</div><span>esbuild / npm</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon php-icon">PHP</div><span>PHPUnit</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon react-icon">PW</div><span>Playwright</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon mysql-icon">SQL</div><span>Migrations</span></div></div>
+                </div>
+              </div>
+
+              <!-- ---- MOBILE & TV ---- -->
+              <div class="skill-tab-content" id="tab-mobile">
+                <div class="row">
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-mobile"></i> Ionic 8 + Capacitor 7</span><span class="skill-percent">88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-android"></i> Kotlin / Media3 (Android TV)</span><span class="skill-percent">70%</span></div><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-tv"></i> D-Pad / 10-foot UI Design</span><span class="skill-percent">85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                    <div class="skill-bar-item"><div class="skill-info"><span class="skill-name"><i class="fa fa-fingerprint"></i> Biometrics, WebAuthn &amp; Secure Storage</span><span class="skill-percent">82%</span></div><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+                  </div>
+                </div>
+                <div class="row mt-4">
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon ng-icon">Io</div><span>Ionic</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon next-icon">Cp</div><span>Capacitor</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon flutter-icon">Fl</div><span>Flutter</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon laravel-icon">Kt</div><span>Kotlin</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon auth-icon"><i class="fa fa-lock"></i></div><span>WebAuthn</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon react-icon">PWA</div><span>PWA</span></div></div>
+                </div>
+              </div>
+
+              <!-- ---- TOOLS ---- -->
+              <div class="skill-tab-content" id="tab-tools">
+                <div class="row">
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-git"></i> Git</span>
+                        <span class="skill-percent">88%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-github"></i> GitHub</span>
+                        <span class="skill-percent">88%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-code"></i> VS Code / PHPStorm</span>
+                        <span class="skill-percent">95%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-paper-plane"></i> Postman (API Testing)</span>
+                        <span class="skill-percent">85%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                      <div class="skill-info">
+                        <span class="skill-name"><i class="fa fa-trello"></i> Jira</span>
+                        <span class="skill-percent">85%</span>
+                      </div>
+                      <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="row mt-4">
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon git-icon"><i class="fa fa-git"></i></div><span>Git</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon gh-icon"><i class="fa fa-github"></i></div><span>GitHub</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon vsc-icon">&lt;/&gt;</div><span>VS Code</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon phpstorm-icon">PS</div><span>PHPStorm</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon post-icon"><i class="fa fa-paper-plane"></i></div><span>Postman</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon jira-icon"><i class="fa fa-trello"></i></div><span>Jira</span></div></div>
+                  <div class="col-4 col-md-3 col-lg-2 mb-3"><div class="tech-card"><div class="tech-icon ts-icon">Az</div><span>Azure DevOps</span></div></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div><!-- /SKILLS -->
+
+      <!-- ======================================================
+           PAGE 4 — PROJECTS
+      ====================================================== -->
+      <div class="page" id="projects">
+        <div class="title-section text-left text-sm-center">
+          <h2>MY <span>PROJECTS</span></h2>
+          <span class="title-bg">Work</span>
+        </div>
+        <div class="projects-page">
+          <div class="main-content">
+            <div class="container">
+
+              <!-- Filter -->
+              <div class="project-filters text-center mb-5">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="client">Client Work</button>
+                <button class="filter-btn" data-filter="personal">Personal Projects</button>
+                <button class="filter-btn" data-filter="ai">AI Integration</button>
+                <button class="filter-btn" data-filter="saas">SaaS &amp; Multi-Tenant</button>
+                <button class="filter-btn" data-filter="erp">ERP &amp; Inventory</button>
+                <button class="filter-btn" data-filter="tv">Mobile &amp; TV</button>
+              </div>
+
+              <p class="text-center open-sans-font mb-5" style="max-width:780px;margin:0 auto 40px;color:var(--text-secondary)">
+                Alongside enterprise client work at TCS, I independently architect, build, test, deploy and operate full products — multi-tenant SaaS, ERP and inventory engines, AI-assisted analytics, native Android TV, and cross-platform apps — each shipped through an automated GitHub Actions pipeline.
+              </p>
+
+              <div class="row project-grid">
+
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="client pharmacy">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#11998e,#38ef7d)">
+                        <i class="fa fa-medkit"></i>
+                      </div>
+                      <div class="project-badge ">Current</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Walgreens – Pharmacy Platform (Angular 20)</h4>
+                      <p class="project-desc">Current engagement. Building Batch Job (run history, filters, failure details), Billing Adjustment (typed reactive forms, custom validators, REST submit/review) and TPA Response modules with standalone components, signal-based state, zoneless change detection, @defer, resource/httpResource and a Module Federation Micro Frontend shell with independently deployed remotes.</p>
+                      <div class="project-tags"><span class="tag">Angular 20</span><span class="tag">Signals</span><span class="tag">Zoneless</span><span class="tag">Module Federation</span><span class="tag">RxJS</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal saas tv ai">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+                        <i class="fa fa-desktop"></i>
+                      </div>
+                      <div class="project-badge ai-badge">Flagship</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">SARA Display Studio – Multi-Tenant Digital Signage SaaS</h4>
+                      <p class="project-desc">Production signage platform for restaurants: media library with SHA-256 de-duplication, playlists and time-slot schedules, draft vs publish with per-TV delivery status, QR-based live guest queue, menu cards, promotions, AI-generated designs with a credit wallet (Razorpay / UPI), and strict organisation-level tenant isolation with platform-admin console. Ships with a user manual, API docs, security audit and a GitHub Actions pipeline that tests, builds, deploys, backs up and health-checks.</p>
+                      <div class="project-tags"><span class="tag">PHP 8.3</span><span class="tag">Vanilla JS (ES modules)</span><span class="tag">MySQL 8</span><span class="tag">GitHub Actions</span><span class="tag">Playwright</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal tv">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">
+                        <i class="fa fa-android"></i>
+                      </div>
+                      <div class="project-badge ">Solo Build</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">SARA Display – Native Android TV Player</h4>
+                      <p class="project-desc">Kotlin + Media3 player paired to the studio with single-use 6-character codes. Keystore-protected tokens, checksum-verified resumable downloads, atomic switch to new content versions, schedules and promotions evaluated on-device (works offline), portrait rotation, voice queue announcements, D-pad diagnostics, proof-of-play and crash/boot recovery.</p>
+                      <div class="project-tags"><span class="tag">Kotlin</span><span class="tag">Media3 / ExoPlayer</span><span class="tag">Android Keystore</span><span class="tag">Offline-first</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal erp">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#ff9a56,#ff6b95)">
+                        <i class="fa fa-cubes"></i>
+                      </div>
+                      <div class="project-badge ">Solo Build</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Restaurant Inventory ERP – 20 Modules</h4>
+                      <p class="project-desc">Ledger-driven inventory engine: 100+ permissions with a role matrix, PO approval bands, GRN with batch capture, weighted-average valuation and FEFO, transfers with goods-in-transit, wastage, stock counts with variance review, recipes/BOM with live food cost, production, supplier returns and payments, immutable audit log with before/after diffs, web installer, backups and concurrency protection.</p>
+                      <div class="project-tags"><span class="tag">PHP 8.2</span><span class="tag">MySQL 8 (InnoDB)</span><span class="tag">REST JSON APIs</span><span class="tag">Bootstrap 5</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal saas ai">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">
+                        <i class="fa fa-line-chart"></i>
+                      </div>
+                      <div class="project-badge ai-badge">AI Powered</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">SARAInfo Sales Analytics &amp; Production Platform</h4>
+                      <p class="project-desc">POS intelligence for multi-outlet restaurants: scheduled and webhook ingestion from Petpooja, Toast, DoorDash and Uber Eats; dashboards by region/day/hour; BCG menu quadrants and market-basket pairing; weighted forecasting; sub-item production planning and wastage; an AI chatbot that turns questions into SQL and answers; review replies, social scheduling and scheduled PDF e-mail reports. Auto-deployed through a signed GitHub webhook.</p>
+                      <div class="project-tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">OpenAI / OpenRouter</span><span class="tag">Cron + Webhooks</span><span class="tag">Chart.js / ECharts</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal erp">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#f7971e,#ffd200)">
+                        <i class="fa fa-calculator"></i>
+                      </div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Recipe Costing &amp; RMC Dashboard</h4>
+                      <p class="project-desc">Recipe-level cost and margin engine: SFG / BFG / FFG recipe hierarchy, daily market-rate price intelligence and price-movement analytics, purchase orders and goods receipts, kitchen stock ledger (in / out / wastage / sales), dynamic categories and units, full RBAC with module toggles and ten numbered, safe migrations. Auto-deploys from GitHub.</p>
+                      <div class="project-tags"><span class="tag">PHP 8.2</span><span class="tag">MySQL 8</span><span class="tag">Bootstrap 5.3</span><span class="tag">RBAC</span><span class="tag">Migrations</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal saas">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb)">
+                        <i class="fa fa-shield"></i>
+                      </div>
+                      <div class="project-badge ">Architecture</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Protected-Calculation Architecture (Three-Tier)</h4>
+                      <p class="project-desc">Re-architected a restaurant app so proprietary formulas never reach a client server: static client front end, a client-side PHP API on the client database, and a private calculation engine reached over Ed25519-signed HTTPS with licences and rate limits. Old-vs-new regression harnesses prove every protected figure is identical to the original.</p>
+                      <div class="project-tags"><span class="tag">PHP</span><span class="tag">Ed25519 Signatures</span><span class="tag">Licensing</span><span class="tag">Regression Harness</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal erp">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#fa709a,#fee140)">
+                        <i class="fa fa-refresh"></i>
+                      </div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Zoho Books Sync Engine</h4>
+                      <p class="project-desc">Read-only, resumable synchroniser that mirrors 29 Zoho Books modules into MySQL: pagination, change detection, soft-delete, OAuth refresh, rate-limit and daily-budget handling, per-module error isolation, and a mock-Zoho test server proving behaviour on MySQL 8.4 and MariaDB 10.11.</p>
+                      <div class="project-tags"><span class="tag">PHP 8.1</span><span class="tag">Zoho Books API</span><span class="tag">OAuth 2.0</span><span class="tag">MySQL / MariaDB</span></div>
+                    </div>
+                  </div>
+                </div>
+
+
+                <!-- 1: BCGS -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="client banking">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#f093fb,#f5576c)">
+                        <i class="fa fa-university"></i>
+                      </div>
+                      <div class="project-badge">Featured</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Bank Confirmation Generation System</h4>
+                      <p class="project-desc">Web platform for Mizuho Bank (Manila) that generates standard and customized bank certificates. Front-end team lead for a 6-member global team — independently designed and delivered 10+ standalone, OnPush components (certificates, user management, audit log, control sheet) with multi-step reactive forms, lazy loading and route guards. Launched with zero post-release production defects.</p>
+                      <div class="project-tags">
+                        <span class="tag">Angular 18</span><span class="tag">PrimeNG</span><span class="tag">.NET</span><span class="tag">SQL</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2: TPG Route Planning Engine -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="client telecom">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">
+                        <i class="fa fa-map-signs"></i>
+                      </div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">TPG Route Planning Engine</h4>
+                      <p class="project-desc">Angular 15 front end for TPG Telecom (Australia)'s P2P fiber route planner on AWS: real-time route visualisation and topology management, 5+ Spring Boot microservice APIs orchestrated with RxJS (switchMap, combineLatest, debounceTime) and route-level lazy loading for faster first load.</p>
+                      <div class="project-tags">
+                        <span class="tag">Angular 15</span><span class="tag">TypeScript</span><span class="tag">Spring Boot</span><span class="tag">AWS</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3: Alensoft -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="client management">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">
+                        <i class="fa fa-bolt"></i>
+                      </div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Alensoft – Energy Management System</h4>
+                      <p class="project-desc">Full-stack energy platform for industrial consumers (client KRYKARD): real-time consumption dashboards, multi-tenant JWT + RBAC security, Core PHP REST APIs, PhpSpreadsheet reports, and a shared Syncfusion component library reused across 8+ modules that cut UI effort by about 30%.</p>
+                      <div class="project-tags">
+                        <span class="tag">Angular 13</span><span class="tag">Core PHP</span><span class="tag">MSSQL</span><span class="tag">Syncfusion</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 4: IMDS -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="client management">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb)">
+                        <i class="fa fa-cubes"></i>
+                      </div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">IMDS – Inventory Management &amp; Distribution System</h4>
+                      <p class="project-desc">Web application to track inventory and distribution, built with a Symfony API back end and JWT-secured authentication for Origin ITFS.</p>
+                      <div class="project-tags">
+                        <span class="tag">Angular 10</span><span class="tag">Symfony</span><span class="tag">MySQL</span><span class="tag">JWT</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 5: O AGRO Fresh Ecommerce -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="client ecommerce">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#fa709a,#fee140)">
+                        <i class="fa fa-shopping-cart"></i>
+                      </div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">O AGRO Fresh – Ecommerce Application</h4>
+                      <p class="project-desc">Ecommerce web application for Origin ITFS with a fully built admin panel for product, order and catalog management.</p>
+                      <div class="project-tags">
+                        <span class="tag">CodeIgniter</span><span class="tag">jQuery</span><span class="tag">MySQL</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 6: Edumeet -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="client management">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#f7971e,#ffd200)">
+                        <i class="fa fa-graduation-cap"></i>
+                      </div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Edumeet – School Management System</h4>
+                      <p class="project-desc">School management web application with exams and video classes for Xmedia Solutions, plus a companion Student &amp; Teacher mobile app built on REST APIs.</p>
+                      <div class="project-tags">
+                        <span class="tag">CodeIgniter</span><span class="tag">MySQL</span><span class="tag">REST API</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 7: Restaurant ERP -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal erp">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#ff9a56,#ff6b95)">
+                        <i class="fa fa-cutlery"></i>
+                      </div>
+                      <div class="project-badge">Solo Build</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Restaurant ERP</h4>
+                      <p class="project-desc">End-to-end restaurant management system designed and built solo — POS billing with KOT printing and split payments, multi-warehouse inventory with batch/FIFO tracking, purchase orders with supplier ledgers, recipe-based production with automatic stock deduction, QR table ordering, loyalty-tiered CRM, HR/payroll, and AI-driven sales forecasting.</p>
+                      <div class="project-tags">
+                        <span class="tag">Laravel 11</span><span class="tag">MySQL</span><span class="tag">Sanctum</span><span class="tag">REST API</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 8: Restaurant Analytics & AI Insights Platform -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal ai saas">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">
+                        <i class="fa fa-bar-chart"></i>
+                      </div>
+                      <div class="project-badge ai-badge">AI Powered</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Restaurant Analytics &amp; AI Insights Platform</h4>
+                      <p class="project-desc">Multi-tenant analytics suite unifying POS data and delivery channels (DoorDash, UberEats, Swiggy, Zomato) into live dashboards, with an OpenAI-powered natural-language query assistant, ML-based sales forecasting, and automated social media post scheduling.</p>
+                      <div class="project-tags">
+                        <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">OpenAI API</span><span class="tag">Chart.js</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 9: Footfall & Restaurant Intelligence Dashboards -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">
+                        <i class="fa fa-users"></i>
+                      </div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Footfall &amp; Restaurant Intelligence Dashboards</h4>
+                      <p class="project-desc">Real-time TV dashboards fusing in-store footfall sensor data (and Google Analytics 4) with POS sales to surface visitor-to-bill conversion, live occupancy versus seating capacity, and short-term sales forecasts, auto-refreshing every 5 minutes for 24/7 display.</p>
+                      <div class="project-tags">
+                        <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Chart.js</span><span class="tag">GA4 API</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 10: Google Business Review Manager -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal ai">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#f7971e,#ffd200)">
+                        <i class="fa fa-star"></i>
+                      </div>
+                      <div class="project-badge ai-badge">AI Powered</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Google Business Review Manager</h4>
+                      <p class="project-desc">OAuth2-secured integration with Google Business Profile to fetch customer reviews and draft AI-generated replies, with AES-256 encrypted token storage, CSRF-protected APIs, and PDO prepared statements throughout.</p>
+                      <div class="project-tags">
+                        <span class="tag">PHP</span><span class="tag">Google Business API</span><span class="tag">OpenAI</span><span class="tag">OAuth 2.0</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 11: SARA StaffConnect -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb)">
+                        <i class="fa fa-id-badge"></i>
+                      </div>
+                      <div class="project-badge">Solo Build</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">SARA StaffConnect</h4>
+                      <p class="project-desc">Staff management platform with a hand-rolled PHP API — custom router, JWT auth middleware, and layered controllers/repositories/services — paired with a React 19 + Vite dashboard using TanStack Query and Recharts.</p>
+                      <div class="project-tags">
+                        <span class="tag">PHP (Custom MVC)</span><span class="tag">React 19</span><span class="tag">JWT</span><span class="tag">Vite</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 12: SARA Dashboards Flutter App -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal tv">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+                        <i class="fa fa-tv"></i>
+                      </div>
+                      <div class="project-badge">Solo Build</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">SARA Dashboards – Cross-Platform Flutter App</h4>
+                      <p class="project-desc">Single Flutter codebase powering restaurant intelligence dashboards (footfall pulse, kitchen workload, channel mix, sales scoreboard) across Android phones, tablets, and Android TV with D-Pad navigation and responsive breakpoints.</p>
+                      <div class="project-tags">
+                        <span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">fl_chart</span><span class="tag">Android TV</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 13: Premium Digital Menu App -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#f857a6,#ff5858)">
+                        <i class="fa fa-cutlery"></i>
+                      </div>
+                      <div class="project-badge">Solo Build</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Premium Digital Menu App</h4>
+                      <p class="project-desc">Offline-first digital menu with an admin editor for drag-reorder items and veg/spice-level metadata — menu data persists client-side via IndexedDB, so browsing works fully offline once cached, with smooth Framer Motion animations.</p>
+                      <div class="project-tags">
+                        <span class="tag">Next.js 16</span><span class="tag">React 19</span><span class="tag">IndexedDB</span><span class="tag">Tailwind CSS</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 14: ReviewPilot -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal ai saas">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#ff5858,#f857a6)">
+                        <i class="fa fa-thumbs-o-up"></i>
+                      </div>
+                      <div class="project-badge ai-badge">AI Powered</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">ReviewPilot – Review Management SaaS</h4>
+                      <p class="project-desc">Multi-tenant SaaS aggregating Google Business Profile and Yelp reviews across multiple restaurant locations, with AI sentiment analysis, OpenAI-drafted replies, an NPS gauge, and automated 30-minute sync jobs.</p>
+                      <div class="project-tags">
+                        <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">React 18</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 15: Video Scheduling & Digital Signage Platform -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal tv">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+                        <i class="fa fa-play-circle"></i>
+                      </div>
+                      <div class="project-badge">Solo Build</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Video Scheduling &amp; Digital Signage Platform</h4>
+                      <p class="project-desc">End-to-end video content-distribution system — an Ionic/Angular admin app for uploading and scheduling media, a companion playback client, and a PHP 8 API securing content delivery with RS256 JWT and refresh-token rotation.</p>
+                      <div class="project-tags">
+                        <span class="tag">Angular 20</span><span class="tag">Ionic</span><span class="tag">Capacitor</span><span class="tag">PHP 8</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 16: Passwordless Auth & Android TV Client -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal tv">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#43e97b,#38f9d7)">
+                        <i class="fa fa-unlock-alt"></i>
+                      </div>
+                      <div class="project-badge">Solo Build</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Passwordless Auth &amp; Android TV Client</h4>
+                      <p class="project-desc">Biometric/passwordless authentication system combining a PHP auth server — WebAuthn registration &amp; login flows, JWT with refresh-token rotation — with an Ionic/Angular client built for Android TV D-Pad navigation.</p>
+                      <div class="project-tags">
+                        <span class="tag">Ionic</span><span class="tag">Angular</span><span class="tag">WebAuthn</span><span class="tag">JWT</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 17: Restaurant Analytics Dashboard v2 -->
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="personal">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb)">
+                        <i class="fa fa-refresh"></i>
+                      </div>
+                      <div class="project-badge">Rebuild</div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">Restaurant Analytics Dashboard v2</h4>
+                      <p class="project-desc">Full rearchitecture of an earlier PHP analytics dashboard into a rate-limited, validated Node/Express API paired with an installable React 18 PWA front end, using Victory charts for offline-capable restaurant reporting.</p>
+                      <div class="project-tags">
+                        <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">React 18</span><span class="tag">PWA</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-xl-4 mb-4 project-item" data-category="client management">
+                  <div class="project-card glass-card">
+                    <div class="project-image">
+                      <div class="project-img-placeholder" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+                        <i class="fa fa-briefcase"></i>
+                      </div>
+                    </div>
+                    <div class="project-content">
+                      <h4 class="project-title">SBAT Assessment · Canli ERP · Ic2know</h4>
+                      <p class="project-desc">Sole developer of the SBAT online assessment app (Core PHP); built sales, purchase and service modules of the Canli ERP in CodeIgniter; contributed to the Ic2know glossary/acronym search app. Earlier: EIS (CakePHP + jqGrid) and an in-house MIS (Angular, Core PHP, JWT) built solo at Atandra.</p>
+                      <div class="project-tags"><span class="tag">Core PHP</span><span class="tag">CodeIgniter</span><span class="tag">CakePHP</span><span class="tag">jqGrid</span><span class="tag">MySQL</span></div>
+                    </div>
+                  </div>
+                </div>
+
+              </div><!-- /.project-grid -->
+            </div>
+          </div>
+        </div>
+      </div><!-- /PROJECTS -->
+
+      <!-- ======================================================
+           PAGE 5 — ENGINEERING (Angular, CI/CD, Quality)
+      ====================================================== -->
+      <div class="page" id="engineering">
+        <div class="title-section text-left text-sm-center">
+          <h2>HOW I <span>ENGINEER</span></h2>
+          <span class="title-bg">Craft</span>
+        </div>
+        <div class="engineering-page">
+          <div class="main-content">
+            <div class="container">
+
+              <!-- Lifecycle -->
+              <div class="lifecycle">
+                <div class="life-step"><i class="fa fa-search"></i><b>Discover</b><span>Requirements &amp; data model</span></div>
+                <div class="life-step"><i class="fa fa-pencil"></i><b>Design</b><span>UX, API contract, schema</span></div>
+                <div class="life-step"><i class="fa fa-code"></i><b>Build</b><span>Front end, back end, mobile/TV</span></div>
+                <div class="life-step"><i class="fa fa-check-square-o"></i><b>Verify</b><span>Unit, API, E2E, a11y, security</span></div>
+                <div class="life-step"><i class="fa fa-rocket"></i><b>Ship</b><span>CI/CD, migrations, backups</span></div>
+                <div class="life-step"><i class="fa fa-heartbeat"></i><b>Operate</b><span>Health checks, logs, support</span></div>
+              </div>
+
+              <hr class="separator">
+
+              <!-- Angular -->
+              <div class="text-center mb-5">
+                <h3 class="text-uppercase custom-title ft-wt-600">Angular <span class="accent-text">in Production</span></h3>
+                <p class="open-sans-font eng-lead">Hands-on from Angular 10 to Angular 20 — upgrading, architecting and shipping. The modern platform features I use on real client work today:</p>
+              </div>
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-signal"></i></div><h4>Signals</h4><p><code>signal</code>, <code>computed</code>, <code>effect</code> and <code>linkedSignal</code> for fine-grained, predictable state in Walgreens modules.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-plug"></i></div><h4>Signal Inputs, Outputs &amp; Queries</h4><p>Signal <code>input()</code> / <code>output()</code> / <code>model()</code> and signal-based <code>viewChild</code> queries.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-bolt"></i></div><h4>Zoneless Change Detection</h4><p><code>provideZonelessChangeDetection</code> — UI updates without Zone.js.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-random"></i></div><h4>Built-in Control Flow</h4><p><code>@if</code>, <code>@for</code>, <code>@switch</code> replacing structural directives.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-hourglass-half"></i></div><h4>@defer Blocks</h4><p>Deferred, lazily hydrated template sections to cut initial bundle and paint time.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-cloud-download"></i></div><h4>resource / httpResource</h4><p>Declarative, signal-driven data loading with built-in loading and error state.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-cube"></i></div><h4>Standalone Components</h4><p>NgModule-free apps with <code>provideRouter</code> / <code>provideHttpClient</code>; used throughout Angular 18–20 work.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-puzzle-piece"></i></div><h4>Micro Frontends</h4><p>Module Federation: host shell + remotes, shared dependencies, independent build/deploy, lazy-loaded remotes.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-lock"></i></div><h4>Guards, Resolvers &amp; Interceptors</h4><p>Functional <code>CanActivateFn</code>, resolvers and <code>HttpInterceptorFn</code> with a <b>single-flight 401 → refresh-token</b> flow, plus <code>inject()</code> DI.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-wpforms"></i></div><h4>Typed Reactive Forms</h4><p>Multi-step forms with custom validators — billing adjustments, certificates, scheduling, login.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-refresh"></i></div><h4>NgRx &amp; RxJS 7</h4><p>Store-based state, <code>switchMap</code>, <code>combineLatest</code>, <code>debounceTime</code>, <code>catchError</code>, <code>BehaviorSubject</code>.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-tachometer"></i></div><h4>Performance</h4><p>OnPush, route-level lazy loading, code splitting, zoneless — measured on large enterprise screens.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-level-up"></i></div><h4>Version Upgrades 10 → 20</h4><p>Planned migrations across 10 → 13 → 15 → 18 → 20 with backward compatibility and no downtime.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-mobile"></i></div><h4>Ionic 8 · Capacitor 7</h4><p>One Angular codebase for web, Android and Android TV; biometrics and secure storage via plugins.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-flask"></i></div><h4>Jasmine / Karma · PrimeNG · Tailwind 4</h4><p>Spec-backed components and services; PrimeNG 20, Angular Material and Syncfusion; Tailwind CSS 4.</p></div></div>
+                </div>
+
+              <hr class="separator">
+
+              <!-- CI/CD -->
+              <div class="text-center mb-5">
+                <h3 class="text-uppercase custom-title ft-wt-600">CI/CD <span class="accent-text">Pipeline</span></h3>
+                <p class="open-sans-font eng-lead">Every push to <code>main</code> is checked, built, shipped, migrated and verified automatically — no manual FTP, no "works on my machine".</p>
+              </div>
+
+              <div class="pipeline">
+                <div class="pipe-step"><span class="pipe-num">1</span><h5>Push to main</h5><p>GitHub triggers CI; PRs run the same tests.</p></div>
+                <div class="pipe-step"><span class="pipe-num">2</span><h5>Static checks</h5><p><code>php -l</code> on every file, JS syntax &amp; unit tests.</p></div>
+                <div class="pipe-step"><span class="pipe-num">3</span><h5>Real-DB tests</h5><p>PHPUnit unit, integration &amp; API suites on a <b>MySQL 8.4</b> service container.</p></div>
+                <div class="pipe-step"><span class="pipe-num">4</span><h5>Build</h5><p>esbuild bundles &amp; minifies a ready-to-upload package.</p></div>
+                <div class="pipe-step"><span class="pipe-num">5</span><h5>Deploy</h5><p>FTPS upload to cPanel — <code>.env</code>, logs, sessions, backups &amp; user uploads excluded.</p></div>
+                <div class="pipe-step"><span class="pipe-num">6</span><h5>Backup + migrate</h5><p>Token-protected route backs up the DB, then applies migrations.</p></div>
+                <div class="pipe-step"><span class="pipe-num">7</span><h5>Health check</h5><p>Retries <code>/api/health</code>; a failed check fails the release.</p></div>
+              </div>
+
+              <div class="row mt-5">
+                <div class="col-12 col-lg-7 mb-4">
+                  <div class="code-block glass-card">
+                    <div class="code-head"><span></span><span></span><span></span><em>.github/workflows/deploy.yml</em></div>
+<pre><code><i class="c"># Deploy on every push to main — checks gate the release</i>
+<b>on</b>: { push: { branches: [main] }, workflow_dispatch: {} }
+<b>concurrency</b>: { group: deploy, cancel-in-progress: false }
+
+<b>jobs</b>:
+  <b>checks</b>:                       <i class="c"># php -l  +  npm test</i>
+    runs-on: ubuntu-latest
+  <b>deploy</b>:
+    <b>needs</b>: checks
+    steps:
+      - run: npm ci &amp;&amp; npm run build
+      - uses: SamKirkland/FTP-Deploy-Action@v4
+        with: { protocol: ftps, exclude: [".env", "storage/**", "uploads/**"] }
+      - run: curl -X POST -H "X-Deploy-Token: $TOKEN" "$APP_URL/api/system/deploy-migrate"
+      - run: <i class="c"># retry /api/health 5x, fail the job if not "ok"</i></code></pre>
+                  </div>
+                </div>
+                <div class="col-12 col-lg-5 mb-4">
+                  <div class="glass-card safeguards">
+                    <h4><i class="fa fa-shield accent-text"></i> Release safeguards</h4>
+                    <ul>
+                      <li><b>Secrets</b> live in GitHub Secrets and server <code>.env</code> — never in the repo.</li>
+                      <li><b>Concurrency lock</b> prevents two deploys racing.</li>
+                      <li><b>Backup before upgrade</b>, idempotent numbered migrations, documented rollback.</li>
+                      <li><b>Webhook variant:</b> GitHub → signed POST, <b>HMAC-SHA256</b> verified, <code>git reset --hard</code> + clean, with gitignored config preserved.</li>
+                      <li><b>Data safety:</b> uploads, logs and sessions are excluded from every sync.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <hr class="separator">
+
+              <!-- Quality & Security -->
+              <div class="text-center mb-5">
+                <h3 class="text-uppercase custom-title ft-wt-600">Quality, Security <span class="accent-text">&amp; Architecture</span></h3>
+              </div>
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-3 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-flask"></i></div><h4>Layered Testing</h4><p>PHPUnit 10, Node test runner, Playwright E2E and axe-core accessibility checks.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-3 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-key"></i></div><h4>Auth Done Right</h4><p>JWT (RS256) with refresh-token rotation, WebAuthn, Sanctum, RBAC with 100+ permissions.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-3 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-user-secret"></i></div><h4>Defence in Depth</h4><p>PDO prepared statements, CSRF tokens, AES-256 encrypted tokens, signed APIs, rate limiting, security audits.</p></div></div>
+                <div class="col-12 col-md-6 col-lg-3 mb-4"><div class="service-card glass-card"><div class="service-icon"><i class="fa fa-book"></i></div><h4>Documented</h4><p>Architecture, API, deployment, multi-tenancy and testing docs plus user manuals shipped with each product.</p></div></div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div><!-- /ENGINEERING -->
+
+      <!-- ======================================================
+           PAGE 6 — EXPERIENCE
+      ====================================================== -->
+      <div class="page" id="experience">
+        <div class="title-section text-left text-sm-center">
+          <h2>MY <span>EXPERIENCE</span></h2>
+          <span class="title-bg">Journey</span>
+        </div>
+        <div class="experience-page">
+          <div class="main-content">
+            <div class="container">
+              <div class="row">
+
+                <!-- Work Experience -->
+                <div class="col-12 col-lg-6">
+                  <h3 class="text-uppercase pb-4 mb-0 text-left text-sm-center custom-title ft-wt-600">
+                    <i class="fa fa-briefcase accent-text"></i> Work Experience
+                  </h3>
                   <div class="resume-box">
                     <ul>
                       <li>
-                        <div class="icon">
-                          <i class="fa fa-briefcase"></i>
-                        </div>
-                        <span class="time open-sans-font text-uppercase">2018 - Present</span>
-                        <h5 class="poppins-font text-uppercase">Web Developer <span class="place open-sans-font">Envato</span>
+                        <div class="icon"><i class="fa fa-briefcase"></i></div>
+                        <span class="time open-sans-font text-uppercase">Jan 2023 – Present</span>
+                        <h5 class="poppins-font text-uppercase">
+                          Senior Angular Developer · System Engineer C1
+                          <span class="place open-sans-font">Tata Consultancy Services – Chennai</span>
                         </h5>
-                        <p class="open-sans-font">Lorem ipsum dolor sit amet, consectetur tempor incididunt ut labore adipisicing elit, </p>
+                        <p class="exp-project"><b>Walgreens – Pharmacy Platform</b> <em>Jan 2026 – Present</em></p>
+                        <ul class="exp-responsibilities">
+                          <li>Building Angular 20 features for the Batch Job, Billing Adjustment and TPA Response modules with standalone components throughout</li>
+                          <li>Signals, zoneless change detection, signal inputs/outputs/model(), built-in control flow, @defer and resource/httpResource</li>
+                          <li>Module Federation Micro Frontends — host shell, independently deployed remotes, shared dependencies, lazy-loaded remotes</li>
+                          <li>Typed reactive forms with custom validators; REST integration; Jasmine/Karma tests and code reviews in an Agile team</li>
+                        </ul>
+                        <p class="exp-project"><b>Mizuho Bank, Manila – BCGS</b> <em>Jun 2024 – Dec 2025</em></p>
+                        <ul class="exp-responsibilities">
+                          <li>Front-End Team Lead for a 6-member global team; independently delivered all Angular 18 modules</li>
+                          <li>10+ standalone, OnPush components — certificates, user management, audit log, control sheet — on .NET REST APIs</li>
+                          <li><strong>Zero post-release production defects</strong> at launch via code reviews, unit tests and Git bare-repo branching</li>
+                        </ul>
+                        <p class="exp-project"><b>TPG Telecom, Australia – Route Planning Engine</b> <em>Jan 2023 – May 2024</em></p>
+                        <ul class="exp-responsibilities">
+                          <li>Angular 15 front end on AWS; integrated 5+ Spring Boot microservice APIs with RxJS; route-level lazy loading</li>
+                        </ul>
+                        <div class="exp-tags">
+                          <span class="exp-tag">Angular 15/18/20</span><span class="exp-tag">Signals</span><span class="exp-tag">Module Federation</span><span class="exp-tag">RxJS</span><span class="exp-tag">PrimeNG</span><span class="exp-tag">Azure DevOps</span>
+                        </div>
                       </li>
                       <li>
-                        <div class="icon">
-                          <i class="fa fa-briefcase"></i>
-                        </div>
-                        <span class="time open-sans-font text-uppercase">2013 - 2018</span>
-                        <h5 class="poppins-font text-uppercase">UI/UX Designer <span class="place open-sans-font">Themeforest</span>
+                        <div class="icon"><i class="fa fa-code"></i></div>
+                        <span class="time open-sans-font text-uppercase">Oct 2021 – Dec 2022</span>
+                        <h5 class="poppins-font text-uppercase">
+                          Software Engineer
+                          <span class="place open-sans-font">Atandra Energy Pvt. Ltd. – Chennai</span>
                         </h5>
-                        <p class="open-sans-font">Lorem incididunt dolor sit amet, consectetur eiusmod dunt doldunt dol elit, tempor incididunt</p>
+                        <ul class="exp-responsibilities">
+                          <li><b>Alensoft</b> (client KRYKARD): industrial energy-management platform with real-time dashboards; shared Syncfusion component library across 8+ modules (~30% less UI effort)</li>
+                          <li><b>MIS</b>: sole developer — sales, service, inventory and KPI dashboards with JWT-secured Core PHP APIs</li>
+                          <li><b>EIS</b>: enterprise information system on CakePHP with jqGrid</li>
+                          <li>JWT authentication and RBAC for multi-tenant data security; PhpSpreadsheet Excel reports</li>
+                        </ul>
+                        <div class="exp-tags">
+                          <span class="exp-tag">Angular 13</span><span class="exp-tag">Core PHP</span><span class="exp-tag">CakePHP</span><span class="exp-tag">MySQL</span><span class="exp-tag">JWT</span><span class="exp-tag">Syncfusion</span>
+                        </div>
                       </li>
                       <li>
-                        <div class="icon">
-                          <i class="fa fa-briefcase"></i>
-                        </div>
-                        <span class="time open-sans-font text-uppercase">2005 - 2013</span>
-                        <h5 class="poppins-font text-uppercase">Consultant <span class="place open-sans-font">Videohive</span>
+                        <div class="icon"><i class="fa fa-code"></i></div>
+                        <span class="time open-sans-font text-uppercase">Nov 2020 – Oct 2021</span>
+                        <h5 class="poppins-font text-uppercase">
+                          Software Developer
+                          <span class="place open-sans-font">Origin ITFS Pvt. Ltd. – Chennai</span>
                         </h5>
-                        <p class="open-sans-font">Lorem ipsum dolor sit amet, tempor incididunt ut laboreconsectetur elit, sed do eiusmod tempor duntt</p>
+                        <ul class="exp-responsibilities">
+                          <li><b>IMDS</b>: inventory &amp; distribution platform — Angular UIs, Symfony REST APIs, JWT and RBAC; real-time stock dashboards with automated reorder triggers</li>
+                          <li><b>O AGRO Fresh</b> ecommerce admin panel and an income/expense MIS with role-based access (CodeIgniter)</li>
+                        </ul>
+                        <div class="exp-tags">
+                          <span class="exp-tag">Angular 10</span><span class="exp-tag">Symfony</span><span class="exp-tag">CodeIgniter</span><span class="exp-tag">MySQL</span><span class="exp-tag">JWT</span>
+                        </div>
+                      </li>
+                      <li>
+                        <div class="icon"><i class="fa fa-graduation-cap"></i></div>
+                        <span class="time open-sans-font text-uppercase">Apr 2019 – Oct 2020</span>
+                        <h5 class="poppins-font text-uppercase">
+                          Junior Web Developer
+                          <span class="place open-sans-font">Xmedia Solutions – Chennai</span>
+                        </h5>
+                        <ul class="exp-responsibilities">
+                          <li><b>Edumeet</b>: sole developer of the school-management web app (exams, live video classes) plus CodeIgniter REST APIs for the Ionic student/teacher apps</li>
+                          <li><b>SBAT</b> online assessment (Core PHP), <b>Canli ERP</b> sales/purchase/service modules, <b>Ic2know</b> search app</li>
+                        </ul>
+                        <div class="exp-tags">
+                          <span class="exp-tag">Angular 10</span><span class="exp-tag">Ionic</span><span class="exp-tag">CodeIgniter</span><span class="exp-tag">jQuery</span><span class="exp-tag">MySQL</span>
+                        </div>
                       </li>
                     </ul>
                   </div>
                 </div>
-                <div class="col-lg-6 m-15px-tb">
+
+                <!-- Education & Certifications -->
+                <div class="col-12 col-lg-6 mt-5 mt-lg-0">
+                  <h3 class="text-uppercase pb-4 mb-0 text-left text-sm-center custom-title ft-wt-600">
+                    <i class="fa fa-graduation-cap accent-text"></i> Education
+                  </h3>
                   <div class="resume-box">
                     <ul>
                       <li>
-                        <div class="icon">
-                          <i class="fa fa-graduation-cap"></i>
-                        </div>
-                        <span class="time open-sans-font text-uppercase">2015</span>
-                        <h5 class="poppins-font text-uppercase">Engineering Degree <span class="place open-sans-font">Oxford University</span>
+                        <div class="icon"><i class="fa fa-university"></i></div>
+                        <span class="time open-sans-font text-uppercase">2017 – 2019</span>
+                        <h5 class="poppins-font text-uppercase">
+                          M.Sc. – Computer Science
+                          <span class="place open-sans-font">Dr. Ambedkar Government Arts College, Chennai</span>
                         </h5>
-                        <p class="open-sans-font">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do tempor incididunt ut labore</p>
+                        <p class="open-sans-font">Graduated with 65% aggregate, building on core computer science fundamentals from undergraduate study.</p>
                       </li>
                       <li>
-                        <div class="icon">
-                          <i class="fa fa-graduation-cap"></i>
-                        </div>
-                        <span class="time open-sans-font text-uppercase">2012</span>
-                        <h5 class="poppins-font text-uppercase">Master Degree <span class="place open-sans-font">Kiev University</span>
+                        <div class="icon"><i class="fa fa-graduation-cap"></i></div>
+                        <span class="time open-sans-font text-uppercase">2014 – 2017</span>
+                        <h5 class="poppins-font text-uppercase">
+                          B.Sc. – Computer Science
+                          <span class="place open-sans-font">Government Arts &amp; Science College, Nandanam, Chennai</span>
                         </h5>
-                        <p class="open-sans-font">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor incididunt ut adipisicing</p>
-                      </li>
-                      <li>
-                        <div class="icon">
-                          <i class="fa fa-graduation-cap"></i>
-                        </div>
-                        <span class="time open-sans-font text-uppercase">2009</span>
-                        <h5 class="poppins-font text-uppercase">Bachelor Degree <span class="place open-sans-font">Tunis High School</span>
-                        </h5>
-                        <p class="open-sans-font">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor ut labore</p>
+                        <p class="open-sans-font">Studied data structures, algorithms, database management, web technologies and object-oriented programming, graduating with 56% aggregate.</p>
                       </li>
                     </ul>
                   </div>
                 </div>
+
               </div>
-              <!-- Experience & Education Ends -->
+
+              <hr class="separator">
+
+              <!-- Key Achievements -->
+              <div class="row">
+                <div class="col-12 text-center mb-5">
+                  <h3 class="text-uppercase custom-title ft-wt-600"><i class="fa fa-line-chart accent-text"></i> Key <span class="accent-text">Achievements</span></h3>
+                </div>
+                <div class="col-6 col-lg-3 mb-4"><div class="box-stats glass-card text-center"><h3 class="ach-num">0</h3><p>Post-release defects at BCGS launch</p></div></div>
+                <div class="col-6 col-lg-3 mb-4"><div class="box-stats glass-card text-center"><h3 class="ach-num">30%</h3><p>Less UI effort via shared Syncfusion library</p></div></div>
+                <div class="col-6 col-lg-3 mb-4"><div class="box-stats glass-card text-center"><h3 class="ach-num">10+</h3><p>Production apps for banking, telecom, pharmacy, energy</p></div></div>
+                <div class="col-6 col-lg-3 mb-4"><div class="box-stats glass-card text-center"><h3 class="ach-num">10→20</h3><p>Angular upgrades, zero downtime</p></div></div>
+                </div>
+
+              <hr class="separator">
+
+              <!-- Awards & Recognition -->
+              <div class="row">
+                <div class="col-12 text-center mb-5">
+                  <h3 class="text-uppercase custom-title ft-wt-600">
+                    <i class="fa fa-trophy accent-text"></i> Awards &amp; Recognition
+                  </h3>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-microchip"></i></div>
+                    <h4>Technical Excellence Award</h4>
+                    <p>TCS Gems — outstanding technical contribution.</p>
+                    <p class="accent-text mt-2 mb-0" style="font-weight:600;">Aug 2024</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-comments"></i></div>
+                    <h4>Feedback Enabler Certificate</h4>
+                    <p>TCS Gems — inspiring role model to colleagues.</p>
+                    <p class="accent-text mt-2 mb-0" style="font-weight:600;">Feb 2025</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-certificate"></i></div>
+                    <h4>Service &amp; Commitment Award</h4>
+                    <p>TCS Gems — 3 years of dedicated service.</p>
+                    <p class="accent-text mt-2 mb-0" style="font-weight:600;">Jan 2026</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-star"></i></div>
+                    <h4>Beyond Performance Awards</h4>
+                    <p>TCS — exceeding expectations on client delivery.</p>
+                    <p class="accent-text mt-2 mb-0" style="font-weight:600;">2024 &amp; 2025</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-flag-checkered"></i></div>
+                    <h4>Xcelerate Warrior Certificate</h4>
+                    <p>TCS — recognised for rapid skill acceleration.</p>
+                    <p class="accent-text mt-2 mb-0" style="font-weight:600;">Jun 2024</p>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                  <div class="service-card glass-card">
+                    <div class="service-icon"><i class="fa fa-cubes"></i></div>
+                    <h4>Node.js Foundation</h4>
+                    <p>TCS Digital certification.</p>
+                    <p class="accent-text mt-2 mb-0" style="font-weight:600;">Dec 2024</p>
+                  </div>
+                </div>
+              </div>
+
             </div>
           </div>
         </div>
-        <!-- Main Content Ends -->
-      </div>
-      <!-- About Ends -->
-      <!-- Portfolio Starts -->
-      <div class="page" id="portfolio">
-        <!-- Main Content Starts -->
-        <div class="portfolio">
-          <!-- Page Title Starts -->
-          <div class="title-section text-left text-sm-center">
-            <h2>my <span>portfolio</span>
-            </h2>
-            <span class="title-bg">works</span>
-          </div>
-          <!-- Page Title Ends -->
-          <div class="main-content text-center">
-            <div id="grid-gallery" class="container grid-gallery">
-              <!-- Portfolio Grid Starts -->
-              <div class="grid-wrap">
-                <ul class="row grid gridlist">
-                  <!-- Portfolio Item Starts -->
-                  <li>
-                    <figure>
-                      <img src="img/projects/project-1.jpg" alt="Portolio Image">
-                      <div>
-                        <span>Image Project</span>
-                      </div>
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Ends -->
-                  <!-- Portfolio Item Starts -->
-                  <li>
-                    <figure>
-                      <img src="img/projects/project-2.jpg" alt="Portolio Image">
-                      <div>
-                        <span>Youtube Project</span>
-                      </div>
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Ends -->
-                  <!-- Portfolio Item Starts -->
-                  <li>
-                    <figure>
-                      <img src="img/projects/project-3.jpg" alt="Portolio Image">
-                      <div>
-                        <span>Slider Project</span>
-                      </div>
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Ends -->
-                  <!-- Portfolio Item Starts -->
-                  <li>
-                    <figure>
-                      <img src="img/projects/project-4.jpg" alt="Portolio Image">
-                      <div>
-                        <span>Local Video Project</span>
-                      </div>
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Ends -->
-                  <!-- Portfolio Item Starts -->
-                  <li>
-                    <figure>
-                      <img src="img/projects/project-5.jpg" alt="Portolio Image">
-                      <div>
-                        <span>Image Project</span>
-                      </div>
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Ends -->
-                  <!-- Portfolio Item Starts -->
-                  <li>
-                    <figure>
-                      <img src="img/projects/project-6.jpg" alt="Portolio Image">
-                      <div>
-                        <span>Image Project</span>
-                      </div>
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Ends -->
-                  <!-- Portfolio Item Starts -->
-                  <li>
-                    <figure>
-                      <img src="img/projects/project-7.jpg" alt="Portolio Image">
-                      <div>
-                        <span>Image Project</span>
-                      </div>
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Ends -->
-                  <!-- Portfolio Item Starts -->
-                  <li>
-                    <figure>
-                      <img src="img/projects/project-8.jpg" alt="Portolio Image">
-                      <div>
-                        <span>Image Project</span>
-                      </div>
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Ends -->
-                  <!-- Portfolio Item Starts -->
-                  <li>
-                    <figure>
-                      <img src="img/projects/project-9.jpg" alt="Portolio Image">
-                      <div>
-                        <span>Image Project</span>
-                      </div>
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Ends -->
-                </ul>
-              </div>
-              <!-- Portfolio Grid Ends -->
-              <!-- Portfolio Details Starts -->
-              <div class="slideshow">
-                <ul>
-                  <!-- Portfolio Item Detail Starts -->
-                  <li>
-                    <figure>
-                      <!-- Project Details Starts -->
-                      <figcaption>
-                        <h3>Image Project</h3>
-                        <div class="row open-sans-font">
-                          <div class="col-12 col-sm-6 mb-2">
-                            <i class="fa fa-file-text-o pr-2"></i>
-                            <span class="project-label">Project </span>: <span class="ft-wt-600 uppercase">Website</span>
-                          </div>
-                          <div class="col-12 col-sm-6 mb-2">
-                            <i class="fa fa-user-o pr-2"></i>
-                            <span class="project-label">Client </span>: <span class="ft-wt-600 uppercase">Envato</span>
-                          </div>
-                          <div class="col-12 col-sm-6 mb-2">
-                            <i class="fa fa-code pr-2"></i>
-                            <span class="project-label">Langages </span>: <span class="ft-wt-600 uppercase">HTML, CSS, Javascript</span>
-                          </div>
-                          <div class="col-12 col-sm-6 mb-2">
-                            <i class="fa fa-external-link pr-2"></i>
-                            <span class="project-label">Preview </span>: <span class="ft-wt-600 uppercase">
-                              <a href="#" target="_blank">www.envato.com</a>
-                            </span>
-                          </div>
-                        </div>
-                      </figcaption>
-                      <!-- Project Details Ends -->
-                      <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-1.jpg" alt="Portolio Image">
-                      <!-- Main Project Content Ends -->
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Detail Ends -->
-                  <!-- Portfolio Item Detail Starts -->
-                  <li>
-                    <figure>
-                      <!-- Project Details Starts -->
-                      <figcaption>
-                        <h3>Youtube Project</h3>
-                        <div class="row open-sans-font">
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-file-text-o pr-2"></i>
-                            <span class="project-label">Project </span>: <span class="ft-wt-600 uppercase">Video</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-user-o pr-2"></i>
-                            <span class="project-label">Client </span>: <span class="ft-wt-600 uppercase">Videohive</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-code pr-2"></i>
-                            <span class="project-label">Langages </span>: <span class="ft-wt-600 uppercase">Adobe After Effects</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-external-link pr-2"></i>
-                            <span class="project-label">Preview </span>: <span class="ft-wt-600 uppercase">
-                              <a href="#" target="_blank">www.videohive.net</a>
-                            </span>
-                          </div>
-                        </div>
-                      </figcaption>
-                      <!-- Project Details Ends -->
-                      <!-- Main Project Content Starts -->
-                      <div class="videocontainer">
-                        <iframe class="youtube-video" src="https://www.youtube.com/embed/7e90gBu4pas?enablejsapi=1&version=3&playerapiid=ytplayer" allowfullscreen></iframe>
-                      </div>
-                      <!-- Main Project Content Ends -->
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Detail Ends -->
-                  <!-- Portfolio Item Detail Starts -->
-                  <li>
-                    <figure>
-                      <!-- Project Details Starts -->
-                      <figcaption>
-                        <h3>Slider Project</h3>
-                        <div class="row open-sans-font">
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-file-text-o pr-2"></i>
-                            <span class="project-label">Project </span>: <span class="ft-wt-600 uppercase">Website</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-user-o pr-2"></i>
-                            <span class="project-label">Client </span>: <span class="ft-wt-600 uppercase">Themeforest</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-code pr-2"></i>
-                            <span class="project-label">Langages </span>: <span class="ft-wt-600 uppercase">HTML, CSS, Javascript</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-external-link pr-2"></i>
-                            <span class="project-label">Preview </span>: <span class="ft-wt-600 uppercase">
-                              <a href="#" target="_blank">www.themeforest.net</a>
-                            </span>
-                          </div>
-                        </div>
-                      </figcaption>
-                      <!-- Project Details Ends -->
-                      <!-- Main Project Content Starts -->
-                      <div id="slider" class="carousel slide portfolio-slider" data-ride="carousel" data-interval="false">
-                        <ol class="carousel-indicators">
-                          <li data-target="#slider" data-slide-to="0" class="active"></li>
-                          <li data-target="#slider" data-slide-to="1"></li>
-                          <li data-target="#slider" data-slide-to="2"></li>
-                        </ol>
-                        <!-- The slideshow -->
-                        <div class="carousel-inner">
-                          <div class="carousel-item active">
-                            <img src="img/projects/project-3.jpg" alt="slide 1">
-                          </div>
-                          <div class="carousel-item">
-                            <img src="img/projects/project-2.jpg" alt="slide 2">
-                          </div>
-                          <div class="carousel-item">
-                            <img src="img/projects/project-1.jpg" alt="slide 3">
-                          </div>
-                        </div>
-                      </div>
-                      <!-- Main Project Content Ends -->
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Detail Ends -->
-                  <!-- Portfolio Item Detail Starts -->
-                  <li>
-                    <figure>
-                      <!-- Project Details Starts -->
-                      <figcaption>
-                        <h3>Local Video Project</h3>
-                        <div class="row open-sans-font">
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-file-text-o pr-2"></i>
-                            <span class="project-label">Project </span>: <span class="ft-wt-600 uppercase">Video</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-user-o pr-2"></i>
-                            <span class="project-label">Client </span>: <span class="ft-wt-600 uppercase">Videohive</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-code pr-2"></i>
-                            <span class="project-label">Langages </span>: <span class="ft-wt-600 uppercase">Adobe Premium</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-external-link pr-2"></i>
-                            <span class="project-label">Preview </span>: <span class="ft-wt-600 uppercase">
-                              <a href="#" target="_blank">www.envato.com</a>
-                            </span>
-                          </div>
-                        </div>
-                      </figcaption>
-                      <!-- Project Details Ends -->
-                      <!-- Main Project Content Starts -->
-                      <video id="video" class="responsive-video" controls poster="img/projects/project-1.jpg">
-                        <source src="img/projects/video.mp4" type="video/mp4">
-                      </video>
-                      <!-- Main Project Content Ends -->
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Detail Ends -->
-                  <!-- Portfolio Item Detail Starts -->
-                  <li>
-                    <figure>
-                      <!-- Project Details Starts -->
-                      <figcaption>
-                        <h3>Image Project</h3>
-                        <div class="row open-sans-font">
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-file-text-o pr-2"></i>
-                            <span class="project-label">Project </span>: <span class="ft-wt-600 uppercase">Website</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-user-o pr-2"></i>
-                            <span class="project-label">Client </span>: <span class="ft-wt-600 uppercase">Envato</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-code pr-2"></i>
-                            <span class="project-label">Langages </span>: <span class="ft-wt-600 uppercase">HTML, CSS, Javascript</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-external-link pr-2"></i>
-                            <span class="project-label">Preview </span>: <span class="ft-wt-600 uppercase">
-                              <a href="#" target="_blank">www.envato.com</a>
-                            </span>
-                          </div>
-                        </div>
-                      </figcaption>
-                      <!-- Project Details Ends -->
-                      <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-5.jpg" alt="Portolio Image">
-                      <!-- Main Project Content Ends -->
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Detail Ends -->
-                  <!-- Portfolio Item Detail Starts -->
-                  <li>
-                    <figure>
-                      <!-- Project Details Starts -->
-                      <figcaption>
-                        <h3>Image Project</h3>
-                        <div class="row open-sans-font">
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-file-text-o pr-2"></i>
-                            <span class="project-label">Project </span>: <span class="ft-wt-600 uppercase">Website</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-user-o pr-2"></i>
-                            <span class="project-label">Client </span>: <span class="ft-wt-600 uppercase">Envato</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-code pr-2"></i>
-                            <span class="project-label">Langages </span>: <span class="ft-wt-600 uppercase">HTML, CSS, Javascript</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-external-link pr-2"></i>
-                            <span class="project-label">Preview </span>: <span class="ft-wt-600 uppercase">
-                              <a href="#" target="_blank">www.envato.com</a>
-                            </span>
-                          </div>
-                        </div>
-                      </figcaption>
-                      <!-- Project Details Ends -->
-                      <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-6.jpg" alt="Portolio Image">
-                      <!-- Main Project Content Ends -->
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Detail Ends -->
-                  <!-- Portfolio Item Detail Starts -->
-                  <li>
-                    <figure>
-                      <!-- Project Details Starts -->
-                      <figcaption>
-                        <h3>Image Project</h3>
-                        <div class="row open-sans-font">
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-file-text-o pr-2"></i>
-                            <span class="project-label">Project </span>: <span class="ft-wt-600 uppercase">Website</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-user-o pr-2"></i>
-                            <span class="project-label">Client </span>: <span class="ft-wt-600 uppercase">Envato</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-code pr-2"></i>
-                            <span class="project-label">Langages </span>: <span class="ft-wt-600 uppercase">HTML, CSS, Javascript</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-external-link pr-2"></i>
-                            <span class="project-label">Preview </span>: <span class="ft-wt-600 uppercase">
-                              <a href="#" target="_blank">www.envato.com</a>
-                            </span>
-                          </div>
-                        </div>
-                      </figcaption>
-                      <!-- Project Details Ends -->
-                      <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-7.jpg" alt="Portolio Image">
-                      <!-- Main Project Content Ends -->
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Detail Ends -->
-                  <!-- Portfolio Item Detail Starts -->
-                  <li>
-                    <figure>
-                      <!-- Project Details Starts -->
-                      <figcaption>
-                        <h3>Image Project</h3>
-                        <div class="row open-sans-font">
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-file-text-o pr-2"></i>
-                            <span class="project-label">Project </span>: <span class="ft-wt-600 uppercase">Website</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-user-o pr-2"></i>
-                            <span class="project-label">Client </span>: <span class="ft-wt-600 uppercase">Envato</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-code pr-2"></i>
-                            <span class="project-label">Langages </span>: <span class="ft-wt-600 uppercase">HTML, CSS, Javascript</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-external-link pr-2"></i>
-                            <span class="project-label">Preview </span>: <span class="ft-wt-600 uppercase">
-                              <a href="#" target="_blank">www.envato.com</a>
-                            </span>
-                          </div>
-                        </div>
-                      </figcaption>
-                      <!-- Project Details Ends -->
-                      <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-8.jpg" alt="Portolio Image">
-                      <!-- Main Project Content Ends -->
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Detail Ends -->
-                  <!-- Portfolio Item Detail Starts -->
-                  <li>
-                    <figure>
-                      <!-- Project Details Starts -->
-                      <figcaption>
-                        <h3>Image Project</h3>
-                        <div class="row open-sans-font">
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-file-text-o pr-2"></i>
-                            <span class="project-label">Project </span>: <span class="ft-wt-600 uppercase">Website</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-user-o pr-2"></i>
-                            <span class="project-label">Client </span>: <span class="ft-wt-600 uppercase">Envato</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-code pr-2"></i>
-                            <span class="project-label">Langages </span>: <span class="ft-wt-600 uppercase">HTML, CSS, Javascript</span>
-                          </div>
-                          <div class="col-6 mb-2">
-                            <i class="fa fa-external-link pr-2"></i>
-                            <span class="project-label">Preview </span>: <span class="ft-wt-600 uppercase">
-                              <a href="#" target="_blank">www.envato.com</a>
-                            </span>
-                          </div>
-                        </div>
-                      </figcaption>
-                      <!-- Project Details Ends -->
-                      <!-- Main Project Content Starts -->
-                      <img src="img/projects/project-9.jpg" alt="Portolio Image">
-                      <!-- Main Project Content Ends -->
-                    </figure>
-                  </li>
-                  <!-- Portfolio Item Detail Ends -->
-                </ul>
-                <!-- Portfolio Navigation Starts -->
-                <nav>
-                  <span class="icon nav-prev">
-                    <img src="img/projects/navigation/left-arrow.png" alt="previous">
-                  </span>
-                  <span class="icon nav-next">
-                    <img src="img/projects/navigation/right-arrow.png" alt="next">
-                  </span>
-                  <span class="nav-close">
-                    <img src="img/projects/navigation/close-button.png" alt="close">
-                  </span>
-                </nav>
-                <!-- Portfolio Navigation Ends -->
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Main Content Ends -->
-      </div>
-      <!-- Portfolio Ends -->
-      <!-- Contact Starts -->
+      </div><!-- /EXPERIENCE -->
+
+      <!-- ======================================================
+           PAGE 7 — CONTACT
+      ====================================================== -->
       <div class="page" id="contact">
         <div class="contact">
           <div class="title-section text-left text-sm-center">
-            <h2>get in <span>touch</span>
-            </h2>
-            <span class="title-bg">contact</span>
+            <h2>GET IN <span>TOUCH</span></h2>
+            <span class="title-bg">Contact</span>
           </div>
           <div class="main-content">
             <div class="container">
               <div class="row">
-                <!-- Left Side Starts -->
-                <div class="col-12 col-lg-4">
-                  <h3 class="text-uppercase custom-title mb-0 ft-wt-600 pb-3">Don't be shy !</h3>
-                  <p class="open-sans-font mb-3">Feel free to get in touch with me. I am always open to discussing new projects, creative ideas or opportunities to be part of your visions.</p>
-                  <p class="open-sans-font custom-span-contact position-relative">
-                    <i class="fa fa-envelope-open position-absolute"></i>
-                    <span class="d-block">mail me</span>lucy@mail.com
+
+                <!-- Contact Info -->
+                <div class="col-12 col-lg-4 mb-5 mb-lg-0">
+                  <h3 class="text-uppercase custom-title mb-0 ft-wt-600 pb-3">Let's Work Together!</h3>
+                  <p class="open-sans-font mb-4">
+                    Need a complete product built, rescued or scaled? I take projects from idea to production — web, mobile, TV, back end, CI/CD and support — as one accountable engineer. Open to freelance, contract and senior full-time roles.
                   </p>
-                  <p class="open-sans-font custom-span-contact position-relative">
-                    <i class="fa fa-phone-square position-absolute"></i>
-                    <span class="d-block">call me</span>+216 21 184 010
-                  </p>
-                  <ul class="social list-unstyled pt-1 mb-5">
-                    <li class="facebook">
-                      <a title="Facebook" href="#">
-                        <i class="fa fa-facebook"></i>
-                      </a>
-                    </li>
-                    <li class="twitter">
-                      <a title="Twitter" href="#">
-                        <i class="fa fa-twitter"></i>
-                      </a>
-                    </li>
-                    <li class="youtube">
-                      <a title="Youtube" href="#">
-                        <i class="fa fa-youtube"></i>
-                      </a>
-                    </li>
-                    <li class="dribbble">
-                      <a title="Dribbble" href="#">
-                        <i class="fa fa-dribbble"></i>
-                      </a>
-                    </li>
+
+                  <div class="contact-info-cards">
+                    <div class="contact-info-card">
+                      <div class="contact-card-icon"><i class="fa fa-envelope"></i></div>
+                      <div class="contact-card-text">
+                        <span class="contact-card-label">Email</span>
+                        <a href="mailto:mohhanraja@gmail.com">mohhanraja@gmail.com</a>
+                      </div>
+                    </div>
+                    <div class="contact-info-card">
+                      <div class="contact-card-icon"><i class="fa fa-phone"></i></div>
+                      <div class="contact-card-text">
+                        <span class="contact-card-label">Phone</span>
+                        <a href="tel:+918681980309">+91 8681980309</a>
+                      </div>
+                    </div>
+                    <div class="contact-info-card">
+                      <div class="contact-card-icon"><i class="fa fa-map-marker"></i></div>
+                      <div class="contact-card-text">
+                        <span class="contact-card-label">Location</span>
+                        <span>Chennai, Tamil Nadu, India</span>
+                      </div>
+                    </div>
+                    <div class="contact-info-card">
+                      <div class="contact-card-icon whatsapp-card-icon"><i class="fa fa-whatsapp"></i></div>
+                      <div class="contact-card-text">
+                        <span class="contact-card-label">WhatsApp</span>
+                        <a href="https://wa.me/918681980309" target="_blank" rel="noopener">Chat on WhatsApp</a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <ul class="social list-unstyled pt-3 mb-4">
+                    <li class="linkedin"><a title="LinkedIn" href="https://www.linkedin.com/in/mohanraj-s-2966441b0/" target="_blank" rel="noopener"><i class="fa fa-linkedin"></i></a></li>
+                    <li><a title="GitHub" href="https://github.com/mohhanraja" target="_blank" rel="noopener"><i class="fa fa-github"></i></a></li>
+                    <li><a title="WhatsApp" href="https://wa.me/918681980309" target="_blank" rel="noopener" style="color:#25d366"><i class="fa fa-whatsapp"></i></a></li>
                   </ul>
+
+                  <a href="resume.html" target="_blank" rel="noopener" id="downloadResume3" class="button">
+                    <span class="button-text">View / Save CV (PDF)</span>
+                    <span class="button-icon fa fa-download"></span>
+                  </a>
                 </div>
-                <!-- Left Side Ends -->
-                <!-- Contact Form Starts -->
+
+                <!-- Contact Form -->
                 <div class="col-12 col-lg-8">
-                  <form class="contactform" method="post" action="php/process-form.php">
-                    <div class="contactform">
+                  <div class="contact-form-wrapper glass-card">
+                    <h4 class="mb-4">Send Me a Message</h4>
+                    <form class="contactform" method="post" action="/" data-netlify="true" netlify-honeypot="bot-field" name="contact" id="contactForm">
+                      <input type="hidden" name="form-name" value="contact">
+                      <p class="d-none">
+                        <label>Don't fill this out if you're human: <input name="bot-field"></label>
+                      </p>
                       <div class="row">
-                        <div class="col-12 col-md-4">
-                          <input autocomplete="off" type="text" name="name" placeholder="YOUR NAME">
+                        <div class="col-12 col-md-6">
+                          <div class="form-group-custom">
+                            <input type="text" name="name" id="fname" placeholder=" " required autocomplete="off">
+                            <label for="fname">Your Name</label>
+                          </div>
                         </div>
-                        <div class="col-12 col-md-4">
-                          <input autocomplete="off" type="email" name="email" placeholder="YOUR EMAIL">
-                        </div>
-                        <div class="col-12 col-md-4">
-                          <input autocomplete="off" type="text" name="subject" placeholder="YOUR SUBJECT">
+                        <div class="col-12 col-md-6">
+                          <div class="form-group-custom">
+                            <input type="email" name="email" id="femail" placeholder=" " required autocomplete="off">
+                            <label for="femail">Your Email</label>
+                          </div>
                         </div>
                         <div class="col-12">
-                          <textarea name="message" placeholder="YOUR MESSAGE"></textarea>
-                          <button type="submit" class="button">
+                          <div class="form-group-custom">
+                            <input type="text" name="subject" id="fsubject" placeholder=" " autocomplete="off">
+                            <label for="fsubject">Subject</label>
+                          </div>
+                        </div>
+                        <div class="col-12">
+                          <div class="form-group-custom">
+                            <textarea name="message" id="fmessage" placeholder=" " required></textarea>
+                            <label for="fmessage">Your Message</label>
+                          </div>
+                        </div>
+                        <div class="col-12">
+                          <button type="submit" class="button send-btn">
                             <span class="button-text">Send Message</span>
                             <span class="button-icon fa fa-send"></span>
                           </button>
@@ -1054,187 +1769,19 @@
                           <span class="output_message text-center font-weight-600 text-uppercase"></span>
                         </div>
                       </div>
-                    </div>
-                  </form>
+                    </form>
+                  </div>
                 </div>
-                <!-- Contact Form Ends -->
+
               </div>
             </div>
           </div>
         </div>
-      </div>
-      <!-- Contact Ends -->
-      <!-- Blog Starts -->
-      <div class="page" id="blog">
-        <div class="blog">
-          <!-- Page Title Starts -->
-          <div class="title-section text-left text-sm-center">
-            <h2>my <span>blog</span>
-            </h2>
-            <span class="title-bg">posts</span>
-          </div>
-          <!-- Page Title Ends -->
-          <!-- Main Content Starts -->
-          <div class="main-content">
-            <div class="container">
-              <!-- Articles Starts -->
-              <div class="row">
-                <!-- Article Starts -->
-                <div class="col-12 col-md-6 col-lg-6 col-xl-4 mb-30">
-                  <article class="post-container">
-                    <div class="post-thumb">
-                      <a href="blog-post-light.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-1.jpg" class="img-fluid" alt="Blog Post">
-                      </a>
-                    </div>
-                    <div class="post-content">
-                      <div class="entry-header">
-                        <h3>
-                          <a href="blog-post-light.html">How to Own Your Audience by Creating an Email List</a>
-                        </h3>
-                      </div>
-                      <div class="entry-content open-sans-font">
-                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore... </p>
-                      </div>
-                    </div>
-                  </article>
-                </div>
-                <!-- Article Ends -->
-                <!-- Article Starts -->
-                <div class="col-12 col-md-6 col-lg-6 col-xl-4 mb-30">
-                  <article class="post-container">
-                    <div class="post-thumb">
-                      <a href="blog-post-light.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-2.jpg" class="img-fluid" alt="">
-                      </a>
-                    </div>
-                    <div class="post-content">
-                      <div class="entry-header">
-                        <h3>
-                          <a href="blog-post-light.html">Top 10 Toolkits for Deep Learning in 2020</a>
-                        </h3>
-                      </div>
-                      <div class="entry-content open-sans-font">
-                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore... </p>
-                      </div>
-                    </div>
-                  </article>
-                </div>
-                <!-- Article Ends -->
-                <!-- Article Starts -->
-                <div class="col-12 col-md-6 col-lg-6 col-xl-4 mb-30">
-                  <article class="post-container">
-                    <div class="post-thumb">
-                      <a href="blog-post-light.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-3.jpg" class="img-fluid" alt="">
-                      </a>
-                    </div>
-                    <div class="post-content">
-                      <div class="entry-header">
-                        <h3>
-                          <a href="blog-post-light.html">Everything You Need to Know About Web Accessibility</a>
-                        </h3>
-                      </div>
-                      <div class="entry-content open-sans-font">
-                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore... </p>
-                      </div>
-                    </div>
-                  </article>
-                </div>
-                <!-- Article Ends -->
-                <!-- Article Starts -->
-                <div class="col-12 col-md-6 col-lg-6 col-xl-4 mb-30">
-                  <article class="post-container">
-                    <div class="post-thumb">
-                      <a href="blog-post-light.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-4.jpg" class="img-fluid" alt="">
-                      </a>
-                    </div>
-                    <div class="post-content">
-                      <div class="entry-header">
-                        <h3>
-                          <a href="blog-post-light.html">How to Inject Humor & Comedy Into Your Brand</a>
-                        </h3>
-                      </div>
-                      <div class="entry-content open-sans-font">
-                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore... </p>
-                      </div>
-                    </div>
-                  </article>
-                </div>
-                <!-- Article Ends -->
-                <!-- Article Starts -->
-                <div class="col-12 col-md-6 col-lg-6 col-xl-4 mb-30">
-                  <article class="post-container">
-                    <div class="post-thumb">
-                      <a href="blog-post-light.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-5.jpg" class="img-fluid" alt="">
-                      </a>
-                    </div>
-                    <div class="post-content">
-                      <div class="entry-header">
-                        <h3>
-                          <a href="blog-post-light.html">Women in Web Design: How To Achieve Success</a>
-                        </h3>
-                      </div>
-                      <div class="entry-content open-sans-font">
-                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore... </p>
-                      </div>
-                    </div>
-                  </article>
-                </div>
-                <!-- Article Ends -->
-                <!-- Article Starts -->
-                <div class="col-12 col-md-6 col-lg-6 col-xl-4 mb-30">
-                  <article class="post-container">
-                    <div class="post-thumb">
-                      <a href="blog-post-light.html" class="d-block position-relative overflow-hidden">
-                        <img src="img/blog/blog-post-6.jpg" class="img-fluid" alt="">
-                      </a>
-                    </div>
-                    <div class="post-content">
-                      <div class="entry-header">
-                        <h3>
-                          <a href="blog-post-light.html">Evergreen versus topical content: An overview</a>
-                        </h3>
-                      </div>
-                      <div class="entry-content open-sans-font">
-                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore... </p>
-                      </div>
-                    </div>
-                  </article>
-                </div>
-                <!-- Article Ends -->
-                <!-- Pagination Starts -->
-                <div class="col-12 mt-4">
-                  <nav>
-                    <ul class="pagination justify-content-center mb-0">
-                      <li class="page-item">
-                        <a class="page-link" href="#">1</a>
-                      </li>
-                      <li class="page-item active">
-                        <a class="page-link" href="#">2</a>
-                      </li>
-                      <li class="page-item">
-                        <a class="page-link" href="#">3</a>
-                      </li>
-                      <li class="page-item">
-                        <a class="page-link" href="#">4</a>
-                      </li>
-                    </ul>
-                  </nav>
-                </div>
-                <!-- Pagination Ends -->
-              </div>
-              <!-- Articles Ends -->
-            </div>
-          </div>
-        </div>
-      </div>
-      <!-- Blog Ends -->
-    </div>
-    <!-- Main Content Ends -->
-    <!-- Template JS Files -->
+      </div><!-- /CONTACT -->
+
+    </div><!-- /.pages -->
+
+    <!-- JS Files -->
     <script src="js/jquery-3.7.1.min.js"></script>
     <script src="js/styleswitcher.js"></script>
     <script src="js/imagesloaded.pkgd.min.js"></script>
@@ -1243,9 +1790,9 @@
     <script src="js/main.js"></script>
     <script src="js/cbpGridGallery.js"></script>
     <script src="js/jquery.hoverdir.js"></script>
-	<script src="js/bootstrap.js"></script>
-	<script src="js/popper.min.js"></script>
-    <script src="js/menu.js"></script>
-    <script src="js/custom.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/menu-mohan.js"></script>
+    <script src="js/portfolio-custom.js"></script>
   </body>
 </html>

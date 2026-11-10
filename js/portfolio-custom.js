@@ -22,12 +22,12 @@
 
   /* ===== TYPED ANIMATION ===== */
   var titles = [
-    'Full Stack Developer',
-    'Angular Developer',
-    'Front-End Team Lead',
-    'PHP Developer',
-    'TypeScript Specialist',
-    'Web Application Developer'
+    'Senior Angular Developer',
+    'Full Stack Product Engineer',
+    'Micro Frontend Architect',
+    'Laravel & PHP Developer',
+    'Android TV & Ionic Developer',
+    'CI/CD & SaaS Builder'
   ];
   var typedEl = document.getElementById('typedTitle');
   if (typedEl) {
@@ -108,7 +108,7 @@
 
   /* ===== DARK / LIGHT MODE ===== */
   var themeBtn = document.getElementById('themeToggle');
-  var dark = true;
+  var dark = !document.body.classList.contains('light');
   if (themeBtn) {
     themeBtn.addEventListener('click', function () {
       dark = !dark;

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohanraj S – Resume</title>
+<style>
+  :root { --navy:#1a2b50; --line:#c9d1e0; --muted:#5b6478; --text:#1c2230; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#eef1f6; font:13px/1.5 "Segoe UI",Inter,Arial,sans-serif; color:var(--text); }
+  .toolbar { position:sticky; top:0; background:#fff; border-bottom:1px solid var(--line); padding:10px 16px; display:flex; gap:10px; justify-content:center; z-index:5; }
+  .toolbar button, .toolbar a { background:var(--navy); color:#fff; border:0; padding:9px 18px; border-radius:6px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .toolbar a.ghost { background:#fff; color:var(--navy); border:1px solid var(--navy); }
+  .sheet { width:210mm; max-width:100%; margin:18px auto; background:#fff; padding:14mm 15mm; box-shadow:0 4px 24px rgba(20,30,60,.12); }
+  h1 { margin:0; font-size:30px; color:var(--navy); letter-spacing:.3px; }
+  .role { color:var(--navy); font-weight:600; font-size:14.5px; margin:2px 0 6px; }
+  .contact { color:var(--muted); font-size:12px; }
+  .contact span+span::before { content:" | "; color:var(--line); }
+  .rule { height:3px; background:var(--navy); margin:10px 0 0; }
+  h2 { margin:15px 0 6px; padding-bottom:3px; border-bottom:1px solid var(--line); font-size:12.5px; letter-spacing:1.2px; color:var(--navy); text-transform:uppercase; }
+  p { margin:0 0 6px; }
+  .skills { display:grid; grid-template-columns:128px 1fr; gap:4px 12px; font-size:12.3px; }
+  .skills b { color:var(--navy); }
+  .job { display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px dashed var(--line); margin-top:11px; padding-bottom:2px; font-weight:700; color:var(--navy); }
+  .job small, .proj small { color:var(--muted); font-weight:500; font-size:11.5px; }
+  .proj { display:flex; justify-content:space-between; margin-top:7px; font-weight:700; }
+  .stack { color:var(--muted); font-style:italic; font-size:11.5px; margin:0 0 2px; }
+  ul { margin:2px 0 4px; padding-left:16px; }
+  li { margin:1px 0; }
+  li::marker { color:var(--navy); }
+  .two { columns:2; column-gap:22px; }
+  .two li { break-inside:avoid; }
+  .edu { display:flex; justify-content:space-between; }
+  @media (max-width:640px){ .sheet{padding:18px;} .skills{grid-template-columns:1fr;} .two{columns:1;} }
+  @media print {
+    body { background:#fff; }
+    .toolbar { display:none; }
+    .sheet { margin:0; box-shadow:none; width:auto; padding:0; }
+    @page { size:A4; margin:12mm 13mm; }
+    .job, .proj { break-after:avoid; }
+    li, .skills > * { break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <button onclick="window.print()">Save as PDF / Print</button>
+  <a class="ghost" href="index.html">← Back to portfolio</a>
+</div>
+
+<main class="sheet">
+  <h1>Mohanraj S</h1>
+  <div class="role">Senior Angular &amp; Full Stack Developer &nbsp;|&nbsp; End-to-End Product Engineer &nbsp;|&nbsp; 8+ Years</div>
+  <div class="contact">
+    <span>+91 86819 80309</span><span>mohhanraja@gmail.com</span><span>Chennai, Tamil Nadu, India</span><br>
+    <span>linkedin.com/in/mohanraj-s-2966441b0</span><span>github.com/mohhanraja</span><span>mohhanraja.netlify.app</span>
+  </div>
+  <div class="rule"></div>
+
+  <h2>Professional Summary</h2>
+  <p>Senior Angular and Full Stack Developer building responsive, high-performance enterprise web applications for pharmacy, banking, telecom and energy clients. At Tata Consultancy Services, currently on the Walgreens platform with <b>Angular 20</b> — Signals, zoneless change detection, standalone components, built-in control flow and <b>Micro Frontend</b> architecture — across the Batch Job, Billing Adjustment and TPA Response modules.</p>
+  <p>Front-end lead of a 6-member global team on Mizuho Bank's BCGS, which launched with <b>zero post-release defects</b>; also delivered TPG Telecom (Australia). Beyond client work, I independently architect, build, test, deploy and operate complete products — multi-tenant SaaS, ERP/inventory engines, AI-assisted analytics, native Android TV and Ionic/Flutter apps — shipped through automated <b>GitHub Actions CI/CD</b> pipelines.</p>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <b>Angular 20</b><span>Standalone Components, Signals (signal, computed, effect, linkedSignal), Signal Inputs/Outputs/model(), Signal Queries, Zoneless Change Detection, Built-in Control Flow (@if, @for, @switch), @defer, resource / httpResource, Functional Guards, Resolvers &amp; Interceptors, inject(), Typed Reactive Forms</span>
+    <b>Micro Frontends</b><span>Module Federation (host shell + remotes), shared dependencies, independent build and deployment, lazy-loaded remotes</span>
+    <b>Angular Core</b><span>Angular 10 → 20 upgrades, RxJS, NgRx, Router, Lazy Loading, HttpClient, OnPush, Angular CLI, Ionic 8 / Capacitor 7</span>
+    <b>Frontend</b><span>TypeScript, JavaScript (ES6+), HTML5, CSS3, SCSS, Bootstrap 5, Tailwind CSS, React 18/19, Next.js, jQuery, Responsive &amp; Cross-Browser Design</span>
+    <b>UI Libraries</b><span>PrimeNG, Angular Material, Syncfusion, TinyMCE, Chart.js / ECharts, html2canvas, jsPDF, jqGrid</span>
+    <b>Backend &amp; Data</b><span>PHP 8 (Core, Laravel, CodeIgniter, Symfony, CakePHP), Node.js / Express, REST APIs, JWT (RS256), WebAuthn, RBAC, MySQL / MSSQL / MongoDB, stored procedures, PhpSpreadsheet</span>
+    <b>Mobile &amp; TV</b><span>Ionic / Capacitor, Flutter, Kotlin + Media3 (Android TV), PWA</span>
+    <b>DevOps &amp; CI/CD</b><span>GitHub Actions (CI + CD), FTPS / cPanel deployment, signed-webhook auto-deploy, DB migrations with pre-deploy backups, health checks, Azure DevOps, AWS (client deployments)</span>
+    <b>Testing</b><span>Jasmine, Karma, PHPUnit, Playwright E2E, axe-core accessibility, code reviews</span>
+    <b>Tools</b><span>Git, GitHub, Jira, Postman, VS Code, PHPStorm, npm, Ubuntu / Windows, Agile / Scrum</span>
+  </div>
+
+  <h2>Professional Experience</h2>
+  <div class="job"><span>Senior Angular Developer (System Engineer C1) · Tata Consultancy Services, Chennai</span><small>Jan 2023 – Present</small></div>
+
+  <div class="proj"><span>Walgreens — Pharmacy Platform</span><small>Jan 2026 – Present</small></div>
+  <div class="stack">Angular 20 · TypeScript · Signals · Zoneless · Standalone · Module Federation · RxJS · REST API</div>
+  <ul>
+    <li>Build Angular 20 features across the <b>Batch Job</b>, <b>Billing Adjustment</b> and <b>TPA Response</b> modules using standalone components throughout.</li>
+    <li>Batch Job: screens to monitor batch runs — status, run history, filters, failure details — with signal-based state.</li>
+    <li>Billing Adjustment: typed Reactive Forms with custom validators, integrated with REST APIs to submit and review adjustments.</li>
+    <li>TPA Response: display and process Third-Party Administrator responses with clear status and error handling.</li>
+    <li>Micro Frontends: Module Federation host shell with independently built and deployed remotes, shared dependencies and lazy-loaded remotes.</li>
+    <li>Zoneless + Signals (<i>provideZonelessChangeDetection</i>, signal/computed/effect/linkedSignal, signal inputs/outputs, model()); built-in control flow, @defer, functional guards/interceptors, inject(), resource / httpResource.</li>
+    <li>Code reviews, Jasmine / Karma unit testing and Git branching in an Agile delivery team.</li>
+  </ul>
+
+  <div class="proj"><span>Mizuho Bank, Manila — Bank Confirmation Generation System (BCGS)</span><small>Jun 2024 – Dec 2025</small></div>
+  <div class="stack">Front-End Team Lead · Team of 6 | Angular 18 · TypeScript · PrimeNG · Bootstrap · RxJS · .NET · SQL</div>
+  <ul>
+    <li>Led the front end for a 6-member global team, independently designing and delivering all Angular 18 modules.</li>
+    <li>Built 10+ production-grade components — Standard and Customized Bank Certificates, User Management, Audit Log, Control Sheet — with Standalone Components and OnPush, integrated with .NET REST APIs via RxJS.</li>
+    <li>Multi-step Reactive Forms with custom validators; lazy loading and route guards for fast load and role-based navigation.</li>
+    <li><b>Zero post-release production defects</b> at launch through code reviews, Jasmine / Karma tests and a Git branching strategy with bare repositories.</li>
+  </ul>
+
+  <div class="proj"><span>TPG Telecom, Australia — Route Planning Engine</span><small>Jan 2023 – May 2024</small></div>
+  <div class="stack">Front-End Developer · Team of 6 | Angular 15 · TypeScript · RxJS · Spring Boot · AWS · GitHub</div>
+  <ul>
+    <li>Built the Angular 15 front end for a P2P telecom fiber route planner on AWS — real-time route visualisation and topology management.</li>
+    <li>Integrated 5+ microservice REST APIs with HttpClient and RxJS (switchMap, combineLatest, debounceTime); route-level lazy loading and code splitting reduced initial load time.</li>
+  </ul>
+
+  <div class="job"><span>Software Engineer · Atandra Energy Pvt. Ltd., Chennai</span><small>Oct 2021 – Dec 2022</small></div>
+  <ul>
+    <li><b>Alensoft</b> (client KRYKARD) — industrial energy-management platform, Angular 13 + Core PHP + MySQL: real-time dashboards, multi-tenant UIs, JWT + RBAC, PhpSpreadsheet reports; shared Syncfusion component library reused across 8+ modules (~30% less UI effort).</li>
+    <li><b>MIS</b> — sole developer: sales, service, inventory and KPI dashboards with JWT-secured Core PHP REST APIs.</li>
+    <li><b>EIS</b> — enterprise information system using CakePHP, jqGrid and MySQL.</li>
+  </ul>
+
+  <div class="job"><span>Software Developer · Origin ITFS Pvt. Ltd., Chennai</span><small>Nov 2020 – Oct 2021</small></div>
+  <ul>
+    <li><b>IMDS</b> — Angular 10 + Symfony inventory &amp; distribution platform with JWT, RBAC, real-time stock dashboards and automated reorder triggers.</li>
+    <li><b>O AGRO Fresh</b> ecommerce admin panel and an income/expense MIS with role-based access (CodeIgniter, jQuery, MySQL).</li>
+  </ul>
+
+  <div class="job"><span>Junior Web Developer · Xmedia Solutions, Chennai</span><small>Apr 2019 – Oct 2020</small></div>
+  <ul>
+    <li><b>Edumeet</b> — sole developer of the school-management web app (exams, live video classes) and CodeIgniter REST APIs for the Ionic student/teacher apps.</li>
+    <li><b>SBAT</b> online assessment (Core PHP), <b>Canli ERP</b> sales/purchase/service modules (CodeIgniter), <b>Ic2know</b> glossary search app.</li>
+  </ul>
+
+  <h2>Independent Product Engineering (Solo, End-to-End)</h2>
+  <ul>
+    <li><b>SARA Display Studio</b> — multi-tenant digital-signage SaaS (PHP 8.3, vanilla JS, MySQL): media library, playlists &amp; schedules, QR live queue, AI-designed creatives with credit wallet (Razorpay / UPI), tenant isolation and platform-admin console. <b>GitHub Actions</b> pipeline: php -l + unit tests → PHPUnit on MySQL 8.4 → esbuild build → FTPS deploy → DB backup + migrate → health check.</li>
+    <li><b>SARA Display Android TV player</b> — Kotlin + Media3, Keystore-protected tokens, checksum-verified resumable downloads, offline-first scheduling, proof-of-play.</li>
+    <li><b>Restaurant Inventory ERP</b> — 20 modules: PO approvals, GRN with batches, weighted-average valuation &amp; FEFO, transfers, stock counts, recipes/BOM, immutable audit log, 100+ permissions.</li>
+    <li><b>Sales Analytics &amp; Production Platform</b> — POS ingestion (Petpooja, Toast, delivery apps), forecasting, BCG quadrants, AI natural-language-to-SQL assistant, scheduled PDF reports; auto-deployed via HMAC-signed GitHub webhook.</li>
+    <li><b>Recipe Costing &amp; RMC Dashboard</b>, <b>Protected-Calculation Architecture</b> (Ed25519-signed calculation API), <b>Zoho Books Sync</b> (29 modules), <b>ReviewPilot</b> (Node/React SaaS), <b>Video Scheduling Platform</b> (Angular 20 + Ionic + PHP 8, RS256 JWT), <b>Passwordless WebAuthn Auth + Android TV client</b>, <b>Laravel 11 Restaurant ERP</b>, <b>Flutter</b> dashboards.</li>
+  </ul>
+
+  <h2>Key Achievements</h2>
+  <ul>
+    <li><b>Zero post-release defects:</b> Mizuho BCGS delivered on time and defect-free at production launch.</li>
+    <li><b>Modern Angular 20 stack at Walgreens:</b> Signals, zoneless, control flow and Micro Frontends across three modules.</li>
+    <li><b>30% less UI effort:</b> shared Syncfusion library across 8+ modules at Atandra.</li>
+    <li><b>Angular upgrades 10 → 13 → 15 → 18 / 20</b> with zero downtime and full backward compatibility.</li>
+    <li><b>10+ production applications</b> for banking, telecom, pharmacy, energy and ecommerce; plus 10+ self-built, self-deployed products.</li>
+  </ul>
+
+  <h2>Core Competencies</h2>
+  <ul class="two">
+    <li>Reusable, component-driven architecture</li>
+    <li>State management with Signals, RxJS and NgRx</li>
+    <li>Performance: lazy loading, OnPush, zoneless</li>
+    <li>Micro Frontend design with Module Federation</li>
+    <li>Multi-tenant SaaS &amp; ERP system design</li>
+    <li>CI/CD, migrations, backups and release safety</li>
+    <li>REST integration, JWT, RBAC and route guards</li>
+    <li>Angular upgrades and migration planning</li>
+    <li>Unit, API, E2E and accessibility testing</li>
+    <li>Agile / Scrum delivery with global teams</li>
+  </ul>
+
+  <h2>Awards &amp; Certifications</h2>
+  <ul class="two">
+    <li>Technical Excellence Award — TCS (Aug 2024)</li>
+    <li>Service &amp; Commitment Award — TCS (Jan 2026)</li>
+    <li>Feedback Enabler Certificate — TCS (Feb 2025)</li>
+    <li>Beyond Performance Awards — TCS (2024, 2025)</li>
+    <li>Xcelerate Warrior Certificate — TCS (Jun 2024)</li>
+    <li>Node.js Foundation — TCS Digital (Dec 2024)</li>
+  </ul>
+
+  <h2>Education &amp; Languages</h2>
+  <div class="edu"><span><b>M.Sc. Computer Science</b> — Dr. Ambedkar Government Arts College, Chennai (University of Madras)</span><span>2017 – 2019</span></div>
+  <div class="edu"><span><b>B.Sc. Computer Science</b> — Government Arts &amp; Science College, Nandanam (University of Madras)</span><span>2014 – 2017</span></div>
+  <p style="margin-top:6px"><b>Languages:</b> Tamil (Native), English (Professional working proficiency)</p>
+</main>
+</body>
+</html>
