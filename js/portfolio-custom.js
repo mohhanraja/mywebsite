@@ -182,7 +182,8 @@
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: new URLSearchParams(new FormData(form)).toString()
       })
-        .then(function () {
+        .then(function (res) {
+          if (!res.ok) { throw new Error('HTTP ' + res.status); }
           if (msgEl) { msgEl.style.color = '#2ecc71'; msgEl.textContent = 'Message sent successfully!'; }
           form.reset();
         })

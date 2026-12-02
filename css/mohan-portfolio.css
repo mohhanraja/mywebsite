@@ -1108,3 +1108,14 @@ body.light .safeguards li b { color: #222; }
 .exp-project em { float: right; font-size: 11px; color: var(--accent-color); font-style: normal; font-weight: 600; }
 body.light .exp-project { color: #222; }
 .ach-num { font-size: 34px; font-weight: 800; color: var(--accent-color); margin: 6px 0; }
+
+
+/* ===== Mobile menu fixes ===== */
+#inputmobile .trigger-mobile,
+#mobile-nav li { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+#inputmobile .trigger-mobile { z-index: 10000; }
+@media (max-width: 991px) {
+  body.menu-open .theme-toggle,
+  body.menu-open .whatsapp-float { opacity: 0; pointer-events: none; }
+  #mobile-nav { z-index: 9990; overflow-y: auto; }
+}
